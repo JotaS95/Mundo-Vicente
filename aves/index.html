@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo de Vicente - Aves</title>
+  <link rel="stylesheet" href="../style.css?v=3">
+</head>
+<body>
+
+<!-- ========== NAVEGACIÓN ========== -->
+<nav class="nav-principal" id="nav">
+  <div class="nav-contenido">
+    <a href="../index.html" class="nav-logo">
+      <img src="../img/general/png-pepe.png" alt="Pepe">
+      <span class="nav-logo-texto">Mundo de Vicente</span>
+    </a>
+    <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
+      <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
+      <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
+      <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
+      <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
+      <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
+      <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
+      <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero-seccion" style="background: linear-gradient(135deg, #4fc3f7 0%, #0288d1 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">¡Las Aves Voladoras!</h1>
+    <p class="hero-subtitulo">Descubre los pájaros más increíbles</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Aves. ¡Aquí conocerás pájaros fantásticos, desde pequeños picaflores hasta águilas gigantes!', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
+
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/aguila-chilena.png" alt="Águila Chilena"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦅 Cazadora rapaz</div>
+            <h3 class="tarjeta-titulo">Águila Chilena</h3>
+            <p class="tarjeta-texto">Es una de las aves rapaces más grandes de Chile. Caza roedores y serpientes desde el cielo con su increíble visión.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Águila Chilena. Es una de las aves rapaces más grandes de Chile. Caza roedores y serpientes desde el cielo con su increíble visión.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/cachudito.png" alt="Cachudito"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐦 Pajarito pequeño</div>
+            <h3 class="tarjeta-titulo">Cachudito</h3>
+            <p class="tarjeta-texto">Un pajarito muy inquieto y pequeño que tiene un copete o cuernitos de plumas en su cabeza.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cachudito. Un pajarito muy inquieto y pequeño que tiene un copete o cuernitos de plumas en su cabeza.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/carpinterito.png" alt="Carpinterito"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🪵 Carpintero menor</div>
+            <h3 class="tarjeta-titulo">Carpinterito</h3>
+            <p class="tarjeta-texto">El pájaro carpintero más pequeño. Trepa los troncos buscando insectos debajo de la corteza de los árboles.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Carpinterito. El pájaro carpintero más pequeño. Trepa los troncos buscando insectos debajo de la corteza de los árboles.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/cernicalo.png" alt="Cernícalo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦅 Rapaz veloz</div>
+            <h3 class="tarjeta-titulo">Cernícalo</h3>
+            <p class="tarjeta-texto">Un pequeño halcón muy rápido que puede quedarse flotando en el aire mientras busca a su presa en el suelo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cernícalo. Un pequeño halcón muy rápido que puede quedarse flotando en el aire mientras busca a su presa en el suelo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/chercan.png" alt="Chercán"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐦 Cantarín</div>
+            <h3 class="tarjeta-titulo">Chercán</h3>
+            <p class="tarjeta-texto">Un ave pequeñita de color café que canta muy fuerte. Siempre levanta su colita cuando está posado.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chercán. Un ave pequeñita de color café que canta muy fuerte. Siempre levanta su colita cuando está posado.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/chincol.png" alt="Chincol"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐦 Ave con collar</div>
+            <h3 class="tarjeta-titulo">Chincol</h3>
+            <p class="tarjeta-texto">Muy común en los campos y jardines. El macho tiene un hermoso collar de color canela en el cuello.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chincol. Muy común en los campos y jardines. El macho tiene un hermoso collar de color canela en el cuello.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/chuncho.png" alt="Chuncho"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦉 Búho diurno</div>
+            <h3 class="tarjeta-titulo">Chuncho</h3>
+            <p class="tarjeta-texto">Un búho muy pequeño que también sale de día. Es un gran cazador a pesar de su tamaño diminuto.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chuncho. Un búho muy pequeño que también sale de día. Es un gran cazador a pesar de su tamaño diminuto.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/diuquita.png" alt="Diuquita"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐦 Gris y blanca</div>
+            <h3 class="tarjeta-titulo">Diuquita</h3>
+            <p class="tarjeta-texto">Un pájaro gris y blanco muy amigable que anda en bandadas. Su canto anuncia el amanecer.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Diuquita. Un pájaro gris y blanco muy amigable que anda en bandadas. Su canto anuncia el amanecer.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/halcon-peregrino.png" alt="Halcón Peregrino"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">⚡ El más rápido</div>
+            <h3 class="tarjeta-titulo">Halcón Peregrino</h3>
+            <p class="tarjeta-texto">¡El animal más rápido del planeta! Cuando cae en picada para cazar puede alcanzar los 300 kilómetros por hora.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Halcón Peregrino. ¡El animal más rápido del planeta! Cuando cae en picada para cazar puede alcanzar los 300 kilómetros por hora.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/lechuza-blanca.png" alt="Lechuza Blanca"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦉 Ave nocturna</div>
+            <h3 class="tarjeta-titulo">Lechuza Blanca</h3>
+            <p class="tarjeta-texto">Tiene la cara en forma de corazón y plumas blancas. Vuela sin hacer nada de ruido para cazar ratones de noche.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Lechuza Blanca. Tiene la cara en forma de corazón y plumas blancas. Vuela sin hacer nada de ruido para cazar ratones de noche.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/loica.png" alt="Loica"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">❤️ Pecho rojo</div>
+            <h3 class="tarjeta-titulo">Loica</h3>
+            <p class="tarjeta-texto">Se reconoce por su hermoso pecho rojo intenso. Vive en campos abiertos y hace su nido en el suelo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Loica. Se reconoce por su hermoso pecho rojo intenso. Vive en campos abiertos y hace su nido en el suelo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/picaflor.png" alt="Picaflor"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌺 Vuelo mágico</div>
+            <h3 class="tarjeta-titulo">Picaflor</h3>
+            <p class="tarjeta-texto">Vuela tan rápido que sus alas zumban. Puede volar hacia atrás y se alimenta del néctar de las flores.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Picaflor. Vuela tan rápido que sus alas zumban. Puede volar hacia atrás y se alimenta del néctar de las flores.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/tordo.png" alt="Tordo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🖤 Pájaro negro</div>
+            <h3 class="tarjeta-titulo">Tordo</h3>
+            <p class="tarjeta-texto">Es de color negro brillante. Le encanta caminar por el pasto buscando insectos y se junta en grupos muy grandes.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tordo. Es de color negro brillante. Le encanta caminar por el pasto buscando insectos y se junta en grupos muy grandes.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/tucuquere.png" alt="Tucúquere"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦉 El gran búho</div>
+            <h3 class="tarjeta-titulo">Tucúquere</h3>
+            <p class="tarjeta-texto">Es el búho más grande de Chile. Tiene plumas en la cabeza que parecen cuernos o grandes orejas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tucúquere. Es el búho más grande de Chile. Tiene plumas en la cabeza que parecen cuernos o grandes orejas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/turca.png" alt="Turca"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦃 Caminadora</div>
+            <h3 class="tarjeta-titulo">Turca</h3>
+            <p class="tarjeta-texto">Una de las aves más típicas. Casi no vuela, prefiere correr rápidamente por el suelo y esconderse en los matorrales.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Turca. Una de las aves más típicas. Casi no vuela, prefiere correr rápidamente por el suelo y esconderse en los matorrales.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/bandurria.png" alt="Bandurria"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦤 Pico largo</div>
+            <h3 class="tarjeta-titulo">Bandurria</h3>
+            <p class="tarjeta-texto">Un ave grande con un pico largo y curvo hacia abajo. Lo usa para buscar gusanitos enterrados en el pasto.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Bandurria. Un ave grande con un pico largo y curvo hacia abajo. Lo usa para buscar gusanitos enterrados en el pasto.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/flamenco-chileno.png" alt="Flamenco Chileno"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦩 Rosado y alto</div>
+            <h3 class="tarjeta-titulo">Flamenco Chileno</h3>
+            <p class="tarjeta-texto">Un ave hermosa de color rosado con patas muy largas. Filtra su comida en las lagunas usando su pico al revés.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Flamenco Chileno. Un ave hermosa de color rosado con patas muy largas. Filtra su comida en las lagunas usando su pico al revés.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/pinguino-magallanes.png" alt="Pingüino de Magallanes"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐧 Ave nadadora</div>
+            <h3 class="tarjeta-titulo">Pingüino de Magallanes</h3>
+            <p class="tarjeta-texto">Aunque tiene alas, no vuela en el cielo sino que "vuela" bajo el agua nadando muy rápido para cazar peces.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pingüino de Magallanes. Aunque tiene alas, no vuela en el cielo sino que vuela bajo el agua nadando muy rápido para cazar peces.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/aves/martin-pescador.png" alt="Martín Pescador"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐟 El pescador</div>
+            <h3 class="tarjeta-titulo">Martín Pescador</h3>
+            <p class="tarjeta-texto">Se sienta en ramas sobre el agua y, cuando ve un pez, se lanza como un clavado perfecto para atraparlo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Martín Pescador. Se sienta en ramas sobre el agua y, cuando ve un pez, se lanza como un clavado perfecto para atraparlo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/aves/cisne-cuello-negro.png" alt="Cisne de Cuello Negro"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦢 Elegancia pura</div>
+            <h3 class="tarjeta-titulo">Cisne de Cuello Negro</h3>
+            <p class="tarjeta-texto">Un hermoso cisne blanco que parece tener un suéter negro en su cuello. Los padres llevan a sus polluelos nadando en su espalda.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cisne de Cuello Negro. Un hermoso cisne blanco que parece tener un suéter negro en su cuello. Los padres llevan a sus polluelos nadando en su espalda.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
+    <path fill="#FF7043" d="M0,30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 L1440,0 L0,0 Z"></path>
+  </svg>
+  <div class="footer-contenido">
+    <button class="btn-narrador-footer" 
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
+      <span class="icono-voz">🔊</span> Escuchar Mensaje
+    </button>
+    <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
+    <p>🌎Sigue explorando, aprendiendo y descubriendo el mundo 🌎</p>
+    <p style="margin-top:15px; opacity:0.6;">🐻💛Pepe y tú son el mejor equipo de exploradores hijo 🐻💛<br>🐻💛Te amo mucho chancho🐻💛</p>
+    <img src="../img/general/png-pepe.png" alt="Pepe" class="footer-pepe">
+  </div>
+</footer>
+
+<div class="pepe-guia" id="pepeGuia">
+  <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
+  <img src="../img/general/png-pepe.png" alt="Pepe guía">
+</div>
+
+<div class="control-narrador" id="controlNarrador">
+  <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
+  <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
+</div>
+
+<button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
+
+<script src="../script.js"></script>
+
+<div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🦋 Insectos — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Insectos</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -18,74 +18,301 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
-      <li><a href="../insectos/index.html" class="nav-activo"><span class="nav-emoji">🦋</span> Insectos</a></li>
+      <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== INSECTOS ========== -->
-<section class="seccion seccion-insectos" id="insectos">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🦋</span> El Increíble Mundo de los Insectos <span class="emoji-titulo">🐛</span>
-    </h2>
-    <p class="seccion-subtitulo">Los insectos son los animales más numerosos del planeta. ¡Hay más de 1 millón de especies!</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #cddc39 0%, #afb42b 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">¡Bichos Asombrosos!</h1>
+    <p class="hero-subtitulo">El mundo oculto de los insectos y arácnidos</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Insectos. ¡Conoce a los pequeños gigantes con seis patas que hacen girar nuestro mundo!', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-imagen">
-        <img src="../img/insectos/insectos.png" alt="Insectos coloridos">
-      </div>
-      <div class="destacada-info">
-        <h3>🔬 Superpoderes de los insectos</h3>
-        <p>Los insectos son verdaderos superhéroes de la naturaleza. Algunos pueden cargar 50 veces su peso, otros brillan en la oscuridad y algunos pueden caminar sobre el agua.</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">💪</span>
-          <div class="dato-texto"><strong>Escarabajo rinoceronte:</strong> Puede cargar 850 veces su propio peso. Si tú fueras así de fuerte, ¡podrías levantar 6 autobuses!</div>
-        </div>
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="datos-curiosos-grid" style="margin-top:50px;">
-      <div class="dato-curioso color-sol aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/insectos/Abeja Melífera.jpg" alt="Abeja Melífera" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/chinita.png" alt="Chinita (Mariquita)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d32f2f;color:#fff;">🐞 Colorida y glotona</div>
+            <h3 class="tarjeta-titulo">Chinita (Mariquita)</h3>
+            <p class="tarjeta-texto">Un pequeño escarabajo rojo con puntitos negros. ¡Son los superhéroes del jardín porque se comen a los pulgones malos!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chinita o Mariquita. Un pequeño escarabajo rojo con puntitos negros. ¡Son los superhéroes del jardín porque se comen a los pulgones malos!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <h4>Abeja Melífera</h4>
-        <p>Visita hasta 5.000 flores en un solo día para hacer miel. Para producir 1 kilo de miel, las abejas deben visitar ¡4 millones de flores!</p>
-      </div>
-      <div class="dato-curioso color-cielo aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/insectos/Mariposa Monarca.jpg" alt="Mariposa Monarca" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/mariposa-monarca.png" alt="Mariposa Monarca"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#f57c00;color:#fff;">🦋 Viajera experta</div>
+            <h3 class="tarjeta-titulo">Mariposa Monarca</h3>
+            <p class="tarjeta-texto">Es naranja con negro. Hace el viaje más largo de todos los insectos, volando miles de kilómetros cada año.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Mariposa Monarca. Es naranja con negro. Hace el viaje más largo de todos los insectos, volando miles de kilómetros cada año.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <h4>Mariposa Monarca</h4>
-        <p>Viaja más de 4.000 kilómetros en su migración. ¡Es como si fueras caminando de Punta Arenas a Lima sin parar!</p>
-      </div>
-      <div class="dato-curioso color-coral aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/insectos/Hormiga Cortadora.jpg" alt="Hormiga Cortadora" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/abeja.png" alt="Abeja"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#fbc02d;color:#fff;">🐝 Fabricante de miel</div>
+            <h3 class="tarjeta-titulo">Abeja</h3>
+            <p class="tarjeta-texto">Trabajan en equipo. Visitan las flores buscando polen y néctar para fabricar la deliciosa y dulce miel que comemos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Abeja. Trabajan en equipo. Visitan las flores buscando polen y néctar para fabricar la deliciosa y dulce miel que comemos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <h4>Hormiga Cortadora</h4>
-        <p>Son granjeras: cortan hojas y las usan para cultivar un hongo especial que es su comida. ¡Inventaron la agricultura millones de años antes que nosotros!</p>
-      </div>
-      <div class="dato-curioso color-hierba aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/insectos/Luciérnaga.jpg" alt="Luciérnaga" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/escarabajo-hercules.png" alt="Escarabajo Hércules"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#4e342e;color:#fff;">🪲 El forzudo</div>
+            <h3 class="tarjeta-titulo">Escarabajo Hércules</h3>
+            <p class="tarjeta-texto">¡El insecto más fuerte del mundo! Puede levantar cosas que pesan 850 veces más que él. Tiene enormes cuernos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Escarabajo Hércules. ¡El insecto más fuerte del mundo! Puede levantar cosas que pesan 850 veces más que él. Tiene enormes cuernos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <h4>Luciérnaga</h4>
-        <p>¡Producen su propia luz! Usan una reacción química en su cuerpo para brillar en la oscuridad. Cada especie tiene su propio patrón de parpadeo.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/hormiga.png" alt="Hormiga"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d84315;color:#fff;">🐜 Pequeña gigante</div>
+            <h3 class="tarjeta-titulo">Hormiga</h3>
+            <p class="tarjeta-texto">Nunca duermen y siempre están trabajando en fila. Viven bajo tierra en enormes ciudades llamadas hormigueros.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Hormiga. Nunca duermen y siempre están trabajando en fila. Viven bajo tierra en enormes ciudades llamadas hormigueros.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/libelula.png" alt="Libélula (Matapiojos)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🚁 Helicóptero natural</div>
+            <h3 class="tarjeta-titulo">Libélula (Matapiojos)</h3>
+            <p class="tarjeta-texto">¡El mejor volador del mundo de los insectos! Puede volar hacia arriba, hacia atrás y quedarse quieta en el aire. Caza mosquitos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Libélula o Matapiojos. ¡El mejor volador del mundo de los insectos! Puede volar hacia arriba, hacia atrás y quedarse quieta en el aire. Caza mosquitos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/mantis.png" alt="Mantis Religiosa"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#388e3c;color:#fff;">🦗 Cazadora ninja</div>
+            <h3 class="tarjeta-titulo">Mantis Religiosa</h3>
+            <p class="tarjeta-texto">Se camufla perfecta entre las hojas y tiene patitas con espinas que usa como trampas mortales para cazar moscas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Mantis Religiosa. Se camufla perfecta entre las hojas y tiene patitas con espinas que usa como trampas mortales para cazar moscas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/saltamontes.png" alt="Saltamontes"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#689f38;color:#fff;">🦗 Gran saltador</div>
+            <h3 class="tarjeta-titulo">Saltamontes</h3>
+            <p class="tarjeta-texto">Sus largas patas traseras funcionan como resortes. ¡Pueden saltar larguísimas distancias y cantan frotando sus alas!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Saltamontes. Sus largas patas traseras funcionan como resortes. ¡Pueden saltar larguísimas distancias y cantan frotando sus alas!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/luciernaga.png" alt="Luciérnaga"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#fbc02d;color:#fff;">✨ Linterna mágica</div>
+            <h3 class="tarjeta-titulo">Luciérnaga</h3>
+            <p class="tarjeta-texto">Es un bichito que tiene un foquito de luz en su colita. Brillan en la noche para encontrar amigos en la oscuridad.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Luciérnaga. Es un bichito que tiene un foquito de luz en su colita. Brillan en la noche para encontrar amigos en la oscuridad.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/ciervo-volante.png" alt="Ciervo Volante (Chiasognathus)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#795548;color:#fff;">🦌 Escarabajo chileno</div>
+            <h3 class="tarjeta-titulo">Ciervo Volante (Chiasognathus)</h3>
+            <p class="tarjeta-texto">Un espectacular escarabajo nativo de los bosques del sur de Chile. El macho tiene unas enormes mandíbulas que parecen cuernos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ciervo Volante. Un espectacular escarabajo nativo de los bosques del sur de Chile. El macho tiene unas enormes mandíbulas que parecen cuernos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/aranita-roja.png" alt="Arañita Roja"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d32f2f;color:#fff;">🕷️ Minúscula</div>
+            <h3 class="tarjeta-titulo">Arañita Roja</h3>
+            <p class="tarjeta-texto">Un ácaro pequeñísimo de color rojo muy brillante que camina por las hojas. (¡Es pariente de las arañas, no un insecto!).</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Arañita Roja. Un ácaro pequeñísimo de color rojo muy brillante que camina por las hojas. ¡Es pariente de las arañas, no un insecto!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/oruga.png" alt="Oruga"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#558b2f;color:#fff;">🐛 Futura mariposa</div>
+            <h3 class="tarjeta-titulo">Oruga</h3>
+            <p class="tarjeta-texto">Es el bebé de la mariposa. Solo se dedica a comer hojas para crecer mucho antes de envolverse en su capullo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Oruga. Es el bebé de la mariposa. Solo se dedica a comer hojas para crecer mucho antes de envolverse en su capullo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/polilla.png" alt="Polilla"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#9e9e9e;color:#fff;">🦋 Mariposa de noche</div>
+            <h3 class="tarjeta-titulo">Polilla</h3>
+            <p class="tarjeta-texto">Es como la prima nocturna de la mariposa. Vuelan de noche y les encanta acercarse a los focos de luz.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Polilla. Es como la prima nocturna de la mariposa. Vuelan de noche y les encanta acercarse a los focos de luz.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/grillo.png" alt="Grillo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#212121;color:#fff;">🎶 Músico nocturno</div>
+            <h3 class="tarjeta-titulo">Grillo</h3>
+            <p class="tarjeta-texto">El pequeño músico del pasto. Cantan en las noches de verano frotando sus alitas. ¡Cri-cri-cri!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Grillo. El pequeño músico del pasto. Cantan en las noches de verano frotando sus alitas. ¡Cri-cri-cri!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/escarabajo-pelotero.png" alt="Escarabajo Pelotero"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#424242;color:#fff;">⚽ Limpiador</div>
+            <h3 class="tarjeta-titulo">Escarabajo Pelotero</h3>
+            <p class="tarjeta-texto">¡El basurero de la naturaleza! Hace bolitas de excremento y las empuja rodando para llevarlas a su casa.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Escarabajo Pelotero. ¡El basurero de la naturaleza! Hace bolitas de excremento y las empuja rodando para llevarlas a su casa.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/tarantula.png" alt="Tarántula Chilena (Araña Pollito)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#6d4c41;color:#fff;">🕷️ Gigante peluda</div>
+            <h3 class="tarjeta-titulo">Tarántula Chilena (Araña Pollito)</h3>
+            <p class="tarjeta-texto">Es muy grande y peludita. Aunque asusta, en realidad es muy tranquila y casi no ve nada. (Tampoco es un insecto, es arácnido).</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Araña Pollito. Es muy grande y peludita. Aunque asusta, en realidad es muy tranquila y casi no ve nada. Tampoco es un insecto, es arácnido.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/avispa.png" alt="Avispa"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#f9a825;color:#fff;">🐝 Cazadora voladora</div>
+            <h3 class="tarjeta-titulo">Avispa</h3>
+            <p class="tarjeta-texto">Prima de la abeja, pero su cuerpo es más liso y delgado. Son grandes cazadoras de otros insectos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Avispa. Prima de la abeja, pero su cuerpo es más liso y delgado. Son grandes cazadoras de otros insectos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/insecto-palo.png" alt="Insecto Palo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#8bc34a;color:#fff;">🎋 Maestro del camuflaje</div>
+            <h3 class="tarjeta-titulo">Insecto Palo</h3>
+            <p class="tarjeta-texto">¡El campeón del escondite! Su cuerpo es idéntico a una ramita o palito de madera, así nadie puede encontrarlo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Insecto Palo. ¡El campeón del escondite! Su cuerpo es idéntico a una ramita o palito de madera, así nadie puede encontrarlo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/insecto-hoja.png" alt="Insecto Hoja"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#66bb6a;color:#fff;">🍃 Disfrazado</div>
+            <h3 class="tarjeta-titulo">Insecto Hoja</h3>
+            <p class="tarjeta-texto">¡Se disfraza de hoja! Hasta tiene las mismas venitas de las hojas verdaderas. Es imposible de ver en un árbol.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Insecto Hoja. ¡Se disfraza de hoja! Hasta tiene las mismas venitas de las hojas verdaderas. Es imposible de ver en un árbol.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/insectos/ciempies.png" alt="Ciempiés"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d84315;color:#fff;">🐛 Muchas patitas</div>
+            <h3 class="tarjeta-titulo">Ciempiés</h3>
+            <p class="tarjeta-texto">Tiene el cuerpo alargado y muchísimas patitas. Corre muy rápido debajo de las piedras buscando su comida.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ciempiés. Tiene el cuerpo alargado y muchísimas patitas. Corre muy rápido debajo de las piedras buscando su comida.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
 </section>
-
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -93,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -104,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -118,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>

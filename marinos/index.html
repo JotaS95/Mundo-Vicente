@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🐋 Océano — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Océano</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -18,67 +18,301 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
       <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
-      <li><a href="../marinos/index.html" class="nav-activo"><span class="nav-emoji">🐋</span> Océano</a></li>
+      <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== ANIMALES MARINOS ========== -->
-<section class="seccion seccion-marinos" id="marinos">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🐋</span> Criaturas del Océano <span class="emoji-titulo">🌊</span>
-    </h2>
-    <p class="seccion-subtitulo">El océano que rodea Punta Arenas está lleno de vida increíble</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #0288d1 0%, #01579b 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">Fondo del Océano</h1>
+    <p class="hero-subtitulo">Explora con los Octonautas el fondo del mar</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección del Océano. ¡Ponte tu traje de buzo para sumergirnos a ver animales increíbles bajo el agua!', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-info">
-        <h3>🐋 La Ballena Jorobada</h3>
-        <p>Estos gigantes gentiles pasan por el Estrecho de Magallanes durante su migración. Pueden medir 16 metros y pesan hasta 40 toneladas. ¡Son famosas por sus cantos que se escuchan a kilómetros bajo el agua!</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🎵</span>
-          <div class="dato-texto"><strong>Cantantes del mar:</strong> El canto de una ballena jorobada puede durar hasta 20 minutos y se escucha a más de 30 kilómetros de distancia.</div>
-        </div>
-      </div>
-      <div class="destacada-imagen">
-        <img src="../img/marinos/animales-marinos.png" alt="Vida marina">
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="tarjeta-grid" style="margin-top:50px;">
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/marinos/Delfín Austral.jpg" alt="Delfín austral"></div>
-        <div class="tarjeta-cuerpo">
-          <h3 class="tarjeta-titulo">🐬 Delfín Austral</h3>
-          <p class="tarjeta-texto">Vive en los canales patagónicos y es uno de los delfines más pequeños del mundo. Le encanta surfear en las olas de los barcos. ¡Puede saltar hasta 2 metros fuera del agua!</p>
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/ballena-azul.png" alt="Ballena Azul"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐋 El gigante del mar</div>
+            <h3 class="tarjeta-titulo">Ballena Azul</h3>
+            <p class="tarjeta-texto">¡El animal más grande que ha existido en la Tierra! Es más grande que cualquier dinosaurio y su corazón es del tamaño de un auto.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ballena Azul. ¡El animal más grande que ha existido en la Tierra! Es más grande que cualquier dinosaurio y su corazón es del tamaño de un auto.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/marinos/Pulpo Patagónico.jfif" alt="Pulpo"></div>
-        <div class="tarjeta-cuerpo">
-          <h3 class="tarjeta-titulo">🐙 Pulpo Patagónico</h3>
-          <p class="tarjeta-texto">Tiene 3 corazones, sangre azul y 8 brazos con ventosas. Puede cambiar de color en menos de 1 segundo y es tan inteligente que puede abrir frascos con tapa de rosca.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/orca.png" alt="Orca"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#212121;color:#fff;">🐬 Lobo de mar</div>
+            <h3 class="tarjeta-titulo">Orca</h3>
+            <p class="tarjeta-texto">Es blanca y negra, súper inteligente y nada muy rápido. Viaja en familia por todos los océanos del mundo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Orca. Es blanca y negra, súper inteligente y nada muy rápido. Viaja en familia por todos los océanos del mundo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/marinos/Centolla Magallánica.jpeg" alt="Centolla"></div>
-        <div class="tarjeta-cuerpo">
-          <h3 class="tarjeta-titulo">🦀 Centolla Magallánica</h3>
-          <p class="tarjeta-texto">¡El cangrejo gigante de Punta Arenas! Puede medir hasta 50 cm con sus patas extendidas. Vive en las frías aguas del estrecho y es famosa en todo el mundo.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/delfin-chileno.png" alt="Delfín Chileno"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐬 Pequeño saltarín</div>
+            <h3 class="tarjeta-titulo">Delfín Chileno</h3>
+            <p class="tarjeta-texto">Es un delfín chiquito de color gris con la guatita blanca. Le encanta saltar y jugar en las olas cerca de la costa.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Delfín Chileno. Es un delfín chiquito de color gris con la guatita blanca. Le encanta saltar y jugar en las olas cerca de la costa.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/lobo-marino.png" alt="Lobo Marino"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#795548;color:#fff;">🦭 León de mar</div>
+            <h3 class="tarjeta-titulo">Lobo Marino</h3>
+            <p class="tarjeta-texto">Un nadador experto. Los machos tienen una melena gruesa como los leones. Descansan tomando sol en las rocas de la playa.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Lobo Marino. Un nadador experto. Los machos tienen una melena gruesa como los leones. Descansan tomando sol en las rocas de la playa.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/tortuga-marina.png" alt="Tortuga Marina"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#388e3c;color:#fff;">🐢 Navegante antigua</div>
+            <h3 class="tarjeta-titulo">Tortuga Marina</h3>
+            <p class="tarjeta-texto">Puede nadar miles de kilómetros en el océano. Tienen un caparazón liso y sus patitas parecen remos para nadar mejor.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tortuga Marina. Puede nadar miles de kilómetros en el océano. Tienen un caparazón liso y sus patitas parecen remos para nadar mejor.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/tiburon-blanco.png" alt="Tiburón Blanco"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#424242;color:#fff;">🦈 Cazador veloz</div>
+            <h3 class="tarjeta-titulo">Tiburón Blanco</h3>
+            <p class="tarjeta-texto">Un gran pez cazador con muchísimos dientes afilados. Puede oler su comida a kilómetros de distancia bajo el agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tiburón Blanco. Un gran pez cazador con muchísimos dientes afilados. Puede oler su comida a kilómetros de distancia bajo el agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/pulpo.png" alt="Pulpo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#c2185b;color:#fff;">🐙 Ocho brazos</div>
+            <h3 class="tarjeta-titulo">Pulpo</h3>
+            <p class="tarjeta-texto">¡Un animal súper inteligente! Tiene ocho tentáculos, tres corazones, y si se asusta puede escupir tinta negra y cambiar de color.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pulpo. ¡Un animal súper inteligente! Tiene ocho tentáculos, tres corazones, y si se asusta puede escupir tinta negra y cambiar de color.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/cangrejo.png" alt="Cangrejo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d32f2f;color:#fff;">🦀 Paseo de lado</div>
+            <h3 class="tarjeta-titulo">Cangrejo</h3>
+            <p class="tarjeta-texto">Tiene dos tenazas muy fuertes y siempre camina de ladito por la playa. Su cuerpo es como una armadura dura.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cangrejo. Tiene dos tenazas muy fuertes y siempre camina de ladito por la playa. Su cuerpo es como una armadura dura.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/caballito-mar.png" alt="Caballito de Mar"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#fbc02d;color:#fff;">🐎 Pequeño corcel</div>
+            <h3 class="tarjeta-titulo">Caballito de Mar</h3>
+            <p class="tarjeta-texto">Su cabeza parece la de un caballo. Nada de pie y los papás caballitos de mar son los que tienen los bebés en su guatita.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Caballito de Mar. Su cabeza parece la de un caballo. Nada de pie y los papás caballitos de mar son los que tienen los bebés en su guatita.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/pez-payaso.png" alt="Pez Payaso"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#e65100;color:#fff;">🐠 Buscando a Nemo</div>
+            <h3 class="tarjeta-titulo">Pez Payaso</h3>
+            <p class="tarjeta-texto">Un pececito naranja con rayas blancas. Vive escondido entre los tentáculos de las anémonas para estar a salvo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pez Payaso. Un pececito naranja con rayas blancas. Vive escondido entre los tentáculos de las anémonas para estar a salvo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/estrella-mar.png" alt="Estrella de Mar"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#f57c00;color:#fff;">⭐ Cinco brazos</div>
+            <h3 class="tarjeta-titulo">Estrella de Mar</h3>
+            <p class="tarjeta-texto">No son peces. Se pegan a las rocas y si pierden un brazo ¡les puede volver a crecer uno nuevo mágicamente!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Estrella de Mar. No son peces. Se pegan a las rocas y si pierden un brazo ¡les puede volver a crecer uno nuevo mágicamente!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/medusa.png" alt="Medusa"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#9c27b0;color:#fff;">🪼 Gelatina del mar</div>
+            <h3 class="tarjeta-titulo">Medusa</h3>
+            <p class="tarjeta-texto">Parecen sombrillas transparentes o gelatinas flotantes. Tienen tentáculos muy largos que pueden dar electricidad si los tocas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Medusa. Parecen sombrillas transparentes o gelatinas flotantes. Tienen tentáculos muy largos que pueden dar electricidad si los tocas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/narval.png" alt="Narval"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦄 Unicornio marino</div>
+            <h3 class="tarjeta-titulo">Narval</h3>
+            <p class="tarjeta-texto">¡El unicornio del mar! Es una ballena del polo norte que tiene un colmillo larguísimo en forma de espiral saliendo de su cabeza.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Narval. ¡El unicornio del mar! Es una ballena del polo norte que tiene un colmillo larguísimo en forma de espiral saliendo de su cabeza.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/mantarraya.png" alt="Mantarraya"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#00838f;color:#fff;">🦅 Ave del mar</div>
+            <h3 class="tarjeta-titulo">Mantarraya</h3>
+            <p class="tarjeta-texto">Es gigante, plana y tiene aletas que parecen alas. Cuando nada, parece que estuviera volando bajo el agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Mantarraya. Es gigante, plana y tiene aletas que parecen alas. Cuando nada, parece que estuviera volando bajo el agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/elefante-marino.png" alt="Elefante Marino"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#5d4037;color:#fff;">🐘 Gigante gordinflón</div>
+            <h3 class="tarjeta-titulo">Elefante Marino</h3>
+            <p class="tarjeta-texto">Es enorme y pesadísimo. Los machos tienen una nariz grande como una trompa pequeña de elefante. Viven en el sur.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Elefante Marino. Es enorme y pesadísimo. Los machos tienen una nariz grande como una trompa pequeña de elefante. Viven en el sur.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/cachalote.png" alt="Cachalote"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#37474f;color:#fff;">🐋 Gran cabeza</div>
+            <h3 class="tarjeta-titulo">Cachalote</h3>
+            <p class="tarjeta-texto">Una ballena con una cabeza gigante con forma de bloque. Puede sumergirse a profundidades extremas para cazar calamares gigantes.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cachalote. Una ballena con una cabeza gigante con forma de bloque. Puede sumergirse a profundidades extremas para cazar calamares gigantes.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/pez-globo.png" alt="Pez Globo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#fbc02d;color:#fff;">🐡 Pelota con púas</div>
+            <h3 class="tarjeta-titulo">Pez Globo</h3>
+            <p class="tarjeta-texto">Cuando se asusta, toma mucha agua y se infla como un globo lleno de púas espinosas para que nadie se lo coma.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pez Globo. Cuando se asusta, toma mucha agua y se infla como un globo lleno de púas espinosas para que nadie se lo coma.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/nutria-marina.png" alt="Nutria Marina (Chungungo)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#795548;color:#fff;">🦦 Peluda y juguetona</div>
+            <h3 class="tarjeta-titulo">Nutria Marina (Chungungo)</h3>
+            <p class="tarjeta-texto">El mamífero marino más pequeño del mundo. Usa piedras para romper conchitas flotando de espaldas en el agua. ¡Muy tierna!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Nutria Marina o Chungungo. El mamífero marino más pequeño del mundo. Usa piedras para romper conchitas flotando de espaldas en el agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/calamar-gigante.png" alt="Calamar Gigante"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ad1457;color:#fff;">🦑 Kraken</div>
+            <h3 class="tarjeta-titulo">Calamar Gigante</h3>
+            <p class="tarjeta-texto">Un monstruo real de las profundidades oscuras. Tiene ojos del tamaño de una pelota de básquetbol y tentáculos larguísimos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Calamar Gigante. Un monstruo real de las profundidades oscuras. Tiene ojos del tamaño de una pelota de básquetbol y tentáculos larguísimos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/oceano/foca-leopardo.png" alt="Foca Leopardo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#616161;color:#fff;">🦭 Cazadora del hielo</div>
+            <h3 class="tarjeta-titulo">Foca Leopardo</h3>
+            <p class="tarjeta-texto">Una foca gigante con manchas como un leopardo. Tiene dientes muy afilados y caza pingüinos en las aguas heladas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Foca Leopardo. Una foca gigante con manchas como un leopardo. Tiene dientes muy afilados y caza pingüinos en las aguas heladas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
 </section>
-
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -86,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -97,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -111,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>

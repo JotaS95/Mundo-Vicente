@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🌳 Árboles — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Árboles</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -18,121 +18,301 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
       <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
-      <li><a href="../arboles/index.html" class="nav-activo"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+      <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== ÁRBOLES ========== -->
-<section class="seccion seccion-arboles" id="arboles">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🌳</span> Los Árboles Gigantes <span class="emoji-titulo">🌲</span>
-    </h2>
-    <p class="seccion-subtitulo">Los árboles son los pulmones de nuestro planeta y hogar de miles de animales</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #4caf50 0%, #1b5e20 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">Gigantes del Bosque</h1>
+    <p class="hero-subtitulo">Conoce a los majestuosos árboles</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Árboles. ¡Ven a conocer a los abuelos gigantes que protegen el bosque!', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-info">
-        <h3>🌾 Los Álamos de la Patagonia</h3>
-        <p>Los álamos fueron traídos a la Patagonia hace mucho tiempo. Con sus hojas doradas en otoño, forman cortinas de viento que protegen casas y cultivos del poderoso viento patagónico que puede soplar a más de 100 km/h.</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🌬️</span>
-          <div class="dato-texto"><strong>Escudos del viento:</strong> En Punta Arenas se plantan en hileras para proteger del viento. ¡Sin ellos, el viento se llevaría hasta los techos!</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">📏</span>
-          <div class="dato-texto"><strong>Crecimiento rápido:</strong> Un álamo puede crecer hasta 2 metros por año. En 10 años puede ser más alto que una casa de 3 pisos.</div>
-        </div>
-      </div>
-      <div class="destacada-imagen">
-        <img src="../img/arboles/arboles-alamos.png" alt="Álamos en otoño">
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="datos-curiosos-grid" style="margin-top:50px;">
-      <div class="dato-curioso color-hierba aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/arboles/Araucaria (Pehuén).jpg" alt="Araucaria" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/araucaria.png" alt="Araucaria (Pehuén)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌲 El paraguas verde</div>
+            <h3 class="tarjeta-titulo">Araucaria (Pehuén)</h3>
+            <p class="tarjeta-texto">Es un árbol nativo muy antiguo, contemporáneo de los dinosaurios. Da ricos piñones que alimentan a los animales.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Araucaria o Pehuén. Es un árbol nativo muy antiguo, contemporáneo de los dinosaurios. Da ricos piñones que alimentan a los animales.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <h4>Araucaria (Pehuén)</h4>
-        <p>¡Este árbol chileno tiene 200 millones de años! Existía cuando había dinosaurios. Sus piñones son deliciosos y los mapuche los llaman "ngüilliu".</p>
-      </div>
-      <div class="dato-curioso color-coral aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/arboles/Alerce Milenario.jpg" alt="Alerce Milenario" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
-        </div>
-        <h4>Alerce Milenario</h4>
-        <p>El alerce del sur de Chile puede vivir más de 3.600 años. ¡Es el segundo árbol más longevo del mundo! Crece solo 1 milímetro de ancho por año.</p>
-      </div>
-      <div class="dato-curioso color-sol aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/arboles/Baobab Africano.webp" alt="Baobab Africano" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
-        </div>
-        <h4>Baobab Africano</h4>
-        <p>¡Puede almacenar 120.000 litros de agua en su tronco! Parece que estuviera plantado al revés, con las raíces hacia el cielo. Vive más de 1.000 años.</p>
-      </div>
-      <div class="dato-curioso color-oceano aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/arboles/Secuoya Gigante.jfif" alt="Secuoya Gigante" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
-        </div>
-        <h4>Secuoya Gigante</h4>
-        <p>Es el árbol más alto del mundo: ¡mide más de 100 metros! Eso es como un edificio de 30 pisos. Vive en California y puede tener 2.000 años de edad.</p>
-      </div>
-    </div>
 
-    <!-- Árboles Nativos de Punta Arenas -->
-    <h3 class="seccion-titulo-sub" style="text-align:center; margin-top:60px; margin-bottom:8px; font-family:var(--font-titulo); font-size:1.8rem; color:var(--color-oceano);">
-      🌲 Árboles Nativos de Punta Arenas 🌲
-    </h3>
-    <p class="seccion-subtitulo" style="text-align:center; margin-bottom:35px; color:var(--color-texto-claro); font-size:1.05rem;">
-      ¡Estas especies crecen en la Patagonia! y ¡aqui en Punta Arenas!
-    </p>
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/lenga.png" alt="Lenga"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🍂 Bosque patagónico</div>
+            <h3 class="tarjeta-titulo">Lenga</h3>
+            <p class="tarjeta-texto">Crece muy alto. En otoño, todo el bosque de lengas se vuelve rojo y anaranjado antes de botar sus hojas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Lenga. Crece muy alto. En otoño, todo el bosque de lengas se vuelve rojo y anaranjado antes de botar sus hojas para dormir en invierno.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
 
-    <div class="datos-curiosos-grid aparicion">
-      <div class="dato-curioso color-hierba aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/flora/Lenga (Nothofagus pumilio).gif" alt="Lenga" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/nirre.png" alt="Ñirre"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌳 El chueco</div>
+            <h3 class="tarjeta-titulo">Ñirre</h3>
+            <p class="tarjeta-texto">Debido al viento patagónico, sus troncos crecen doblados y chuequitos casi rozando el suelo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ñirre. Debido al fuerte viento patagónico, sus troncos crecen doblados y chuequitos casi rozando el suelo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <div class="tarjeta-etiqueta" style="margin-bottom:8px;">📍 Punta Arenas</div>
-        <h4>Lenga (Nothofagus pumilio)</h4>
-        <p>Es el árbol más famoso de nuestra zona. En otoño, sus hojas cambian de color a un rojo brillante, ¡parece que el bosque estuviera en llamas!</p>
-      </div>
-      <div class="dato-curioso color-cielo aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/flora/Coigüe de Magallanes (Nothofagus betuloides).jpg" alt="Coigüe de Magallanes" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/coigue.png" alt="Coigüe"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌲 Siempre verde</div>
+            <h3 class="tarjeta-titulo">Coigüe</h3>
+            <p class="tarjeta-texto">Un árbol gigante que nunca bota sus hojas. Puede vivir cientos de años y medir más de 40 metros.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Coigüe. Un árbol gigante que nunca bota sus hojas. Puede vivir cientos de años y medir más de 40 metros.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <div class="tarjeta-etiqueta" style="margin-bottom:8px;">📍 Punta Arenas</div>
-        <h4>Coigüe de Magallanes</h4>
-        <p>Un árbol siempre verde que nunca pierde sus hojas, incluso en el invierno más frío. Es un gigante que protege a los demás animales del bosque.</p>
-      </div>
-      <div class="dato-curioso color-lavanda aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/flora/Ñirre (Nothofagus antarctica).webp" alt="Ñirre" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/canelo.png" alt="Canelo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌸 Árbol sagrado</div>
+            <h3 class="tarjeta-titulo">Canelo</h3>
+            <p class="tarjeta-texto">Es el árbol sagrado del pueblo Mapuche. Tiene tronco liso y hermosas flores blancas con forma de estrella.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Canelo. Es el árbol sagrado del pueblo Mapuche. Tiene tronco liso y hermosas flores blancas con forma de estrella.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <div class="tarjeta-etiqueta" style="margin-bottom:8px;">📍 Punta Arenas</div>
-        <h4>Ñirre (Nothofagus antarctica)</h4>
-        <p>Muy valiente y resistente. Cuando el viento sopla muy fuerte, el Ñirre se dobla pero no se rompe. ¡Es un verdadero guerrero de la Patagonia!</p>
-      </div>
-      <div class="dato-curioso color-sol aparicion">
-        <div class="img-zoom-wrapper">
-          <img src="../img/flora/sauce chileno o criollo (Salix humboldtiana).gif" alt="Sauce Criollo" style="width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin:0;animation:none;">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/alerce.png" alt="Alerce"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌲 El abuelo del sur</div>
+            <h3 class="tarjeta-titulo">Alerce</h3>
+            <p class="tarjeta-texto">¡Uno de los árboles más longevos del mundo! Crecen muy lento y pueden vivir más de 3.000 años.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Alerce. ¡Uno de los árboles más antiguos del mundo! Crecen muy lento y pueden vivir más de tres mil años.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-        <div class="tarjeta-etiqueta" style="margin-bottom:8px;">📍 Punta Arenas</div>
-        <h4>Sauce Chileno (Salix humboldtiana)</h4>
-        <p>Le encanta vivir cerca del agua. Sus ramas largas y delgadas bailan con el viento. Es el único sauce que es nativo de nuestra región.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/arrayan.png" alt="Arrayán"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🧡 Tronco naranja</div>
+            <h3 class="tarjeta-titulo">Arrayán</h3>
+            <p class="tarjeta-texto">Fácil de reconocer porque su tronco no tiene corteza, es súper suave, helado y de color rojo anaranjado.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Arrayán. Fácil de reconocer porque su tronco no tiene corteza, es súper suave, helado y de color rojo anaranjado.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/roble.png" alt="Roble"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌳 Muy fuerte</div>
+            <h3 class="tarjeta-titulo">Roble</h3>
+            <p class="tarjeta-texto">Un árbol de tronco muy grueso y madera súper dura. En otoño bota hojas preciosas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Roble. Un árbol de tronco muy grueso y madera súper dura. En otoño bota hojas preciosas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/peumo.png" alt="Peumo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🔴 Frutitos rojos</div>
+            <h3 class="tarjeta-titulo">Peumo</h3>
+            <p class="tarjeta-texto">Da unos frutos rosados/rojos que tienen un olor muy fuerte. Sus hojas brillantes huelen súper bien al apretarlas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Peumo. Da unos frutos rojos que tienen un olor muy fuerte. Sus hojas brillantes huelen súper bien al apretarlas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/quillay.png" alt="Quillay"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🧼 Árbol de jabón</div>
+            <h3 class="tarjeta-titulo">Quillay</h3>
+            <p class="tarjeta-texto">¡Su corteza hace espuma como si fuera champú o jabón cuando la mezclas con agua!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Quillay. ¡Su corteza hace espuma como si fuera champú o jabón cuando la mezclas con agua!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/maqui.png" alt="Maqui"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🍇 Superfruta</div>
+            <h3 class="tarjeta-titulo">Maqui</h3>
+            <p class="tarjeta-texto">Un árbol pequeñito que da unos frutos negros diminutos súper saludables. Si lo comes, ¡te dejará la lengua morada!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Maqui. Un árbol pequeñito que da unos frutos negros diminutos súper saludables. Si lo comes, ¡te dejará la lengua morada!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/pino.png" alt="Pino"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌲 Árbol de navidad</div>
+            <h3 class="tarjeta-titulo">Pino</h3>
+            <p class="tarjeta-texto">Tiene hojas en forma de agujas y conos de madera (piñas). Son los típicos árboles que decoramos en Navidad.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pino. Tiene hojas en forma de agujas y conos de madera llamados piñas. Son los típicos árboles que decoramos en Navidad.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/sauce.png" alt="Sauce Llorón"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌿 Ramas tristes</div>
+            <h3 class="tarjeta-titulo">Sauce Llorón</h3>
+            <p class="tarjeta-texto">Tiene ramas muy largas y flexibles que cuelgan hacia el suelo, ¡como si el árbol estuviera llorando!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Sauce Llorón. Tiene ramas muy largas y flexibles que cuelgan hacia el suelo, ¡como si el árbol estuviera llorando!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/manzano.png" alt="Manzano"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🍎 Ricas manzanas</div>
+            <h3 class="tarjeta-titulo">Manzano</h3>
+            <p class="tarjeta-texto">El árbol donde crecen las deliciosas manzanas crujientes. En primavera se llena de cientos de flores blancas y rosas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Manzano. El árbol donde crecen las deliciosas manzanas crujientes. En primavera se llena de cientos de flores blancas y rosas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/boldo.png" alt="Boldo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">☕ Hoja sanadora</div>
+            <h3 class="tarjeta-titulo">Boldo</h3>
+            <p class="tarjeta-texto">Sus hojitas son muy ásperas y tienen un olor muy especial. Cuando te duele la guatita, tomar agüita de boldo te mejora.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Boldo. Sus hojitas son muy ásperas y huelen muy especial. Cuando te duele la guatita, tomar agüita de boldo te mejora.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/cipres.png" alt="Ciprés de las Guaitecas"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌲 Madera de bote</div>
+            <h3 class="tarjeta-titulo">Ciprés de las Guaitecas</h3>
+            <p class="tarjeta-texto">Crece en zonas pantanosas y frías. Su madera no se pudre nunca con el agua, por eso hacían botes con ella.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ciprés de las Guaitecas. Crece en zonas pantanosas y frías. Su madera no se pudre con el agua, por eso hacían botes con ella.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/tepa.png" alt="Tepa"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌳 El oloroso</div>
+            <h3 class="tarjeta-titulo">Tepa</h3>
+            <p class="tarjeta-texto">Un árbol enorme de nuestros bosques del sur. ¡Sus hojas tienen un olor súper intenso como a laurel que perfuma todo el lugar!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tepa. Un árbol enorme de nuestros bosques del sur. ¡Sus hojas tienen un olor súper intenso que perfuma todo el lugar!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/ruil.png" alt="Ruil"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🍂 Extremo peligro</div>
+            <h3 class="tarjeta-titulo">Ruil</h3>
+            <p class="tarjeta-texto">Es un árbol que solo existe en un pequeño rinconcito de Chile y en ninguna otra parte del mundo. ¡Tenemos que cuidarlo muchísimo!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ruil. Es un árbol que solo existe en un pequeño rinconcito de Chile y en ninguna otra parte del mundo. ¡Tenemos que cuidarlo muchísimo!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/ulmo.png" alt="Ulmo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🍯 Miel dulce</div>
+            <h3 class="tarjeta-titulo">Ulmo</h3>
+            <p class="tarjeta-texto">En verano se llena de unas flores blancas hermosísimas. Las abejas adoran este árbol para hacer una de las mieles más ricas de Chile.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Ulmo. En verano se llena de unas flores blancas hermosísimas. Las abejas adoran este árbol para hacer una de las mieles más ricas de Chile.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/arboles/palma-chilena.png" alt="Palma Chilena"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">🌴 La gigante</div>
+            <h3 class="tarjeta-titulo">Palma Chilena</h3>
+            <p class="tarjeta-texto">¡La palmera más alta y gruesa del mundo! Puede pesar lo mismo que un elefante y da unos coquitos pequeños y dulces.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Palma Chilena. ¡La palmera más alta y gruesa del mundo! Puede pesar lo mismo que un elefante y da unos coquitos pequeños y dulces.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
 </section>
-
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -140,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -151,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -165,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>

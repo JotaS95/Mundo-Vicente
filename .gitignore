@@ -1,0 +1,15 @@
+# Secretos, respaldos y archivos locales pesados (no subir al repositorio)
+.env
+*.docx
+*.zip
+*.pdf
+*.bak
+__pycache__/
+temp_docx_extract/
+extracted_texts/
+Img-refencia/
+backup_reforma/
+assets/imagenes_backup_caricatura/
+pendientes/
+mas_flora*.txt
+mantenimiento.html

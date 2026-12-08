@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🐧 Fauna — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Fauna</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -17,7 +17,8 @@
     </a>
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
-      <li><a href="../fauna/index.html" class="nav-activo"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
@@ -25,78 +26,289 @@
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== FAUNA DE PUNTA ARENAS ========== -->
-<section class="seccion seccion-fauna" id="fauna">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🐧</span> Fauna de Punta Arenas <span class="emoji-titulo">🦊</span>
-    </h2>
-    <p class="seccion-subtitulo">¡Conoce los animales más asombrosos que viven en la Patagonia chilena!</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #66bb6a 0%, #388e3c 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">Fauna Terrestre</h1>
+    <p class="hero-subtitulo">Descubre los increíbles animales terrestres</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Fauna. Aquí conocerás pumas, zorros y guanacos.', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-imagen">
-        <img src="../img/fauna/pinguinos-magallanes.png" alt="Pingüinos de Magallanes">
-      </div>
-      <div class="destacada-info">
-        <h3>🐧 Pingüinos de Magallanes</h3>
-        <p>Estos simpáticos pingüinos viven en grandes colonias cerca de Punta Arenas. Miden entre 60 y 75 cm y pesan alrededor de 4 kilos. ¡Pueden nadar a velocidades de hasta 25 km/h persiguiendo peces!</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">💡</span>
-          <div class="dato-texto"><strong>¿Sabías que…?</strong> Los pingüinos de Magallanes hacen el mismo nido todos los años y vuelven al mismo lugar. ¡Son muy fieles a su hogar!</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🥚</span>
-          <div class="dato-texto"><strong>Dato curioso:</strong> Ponen solo 2 huevos y ambos padres se turnan para cuidarlos durante 40 días.</div>
-        </div>
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="datos-curiosos-grid" style="margin-top:50px;">
-      <div class="dato-curioso color-cielo aparicion">
-        <span class="dato-icono">🦅</span>
-        <h4>Cóndor Andino</h4>
-        <p>¡El ave voladora más grande del mundo! Sus alas pueden medir más de 3 metros. Vuela sobre los Andes patagónicos sin batir las alas, usando las corrientes de aire.</p>
-      </div>
-      <div class="dato-curioso color-coral aparicion">
-        <span class="dato-icono">🦊</span>
-        <h4>Zorro Culpeo</h4>
-        <p>Es el zorro más grande de Chile. Tiene un pelaje rojizo-gris hermoso y es muy astuto. Come ratones, liebres y hasta frutos silvestres del bosque patagónico.</p>
-      </div>
-      <div class="dato-curioso color-hierba aparicion">
-        <span class="dato-icono">🦫</span>
-        <h4>Huemul</h4>
-        <p>Es el ciervo más austral del mundo y está en el escudo de Chile. Es tímido y vive en los bosques de la Patagonia. ¡Está en peligro de extinción y debemos cuidarlo!</p>
-      </div>
-      <div class="dato-curioso color-lavanda aparicion">
-        <span class="dato-icono">🦭</span>
-        <h4>Lobo Marino</h4>
-        <p>Vive en las costas del Estrecho de Magallanes. Los machos pueden pesar hasta 300 kilos. ¡Les encanta tomar sol sobre las rocas y son excelentes nadadores!</p>
-      </div>
-      <div class="dato-curioso color-sol aparicion">
-        <span class="dato-icono">🦆</span>
-        <h4>Caiquén</h4>
-        <p>Es un ganso patagónico muy elegante. El macho es blanco y la hembra tiene rayas cafés. Siempre andan en pareja y cuidan mucho a sus crías en las praderas.</p>
-      </div>
-      <div class="dato-curioso color-turquesa aparicion">
-        <span class="dato-icono">🐰</span>
-        <h4>Güiña</h4>
-        <p>¡Es el gato salvaje más pequeño de América! Mide solo 40 cm y vive escondido en los bosques. Es nocturno y casi nadie logra verlo. ¡Una criatura misteriosa!</p>
-      </div>
-      <div class="dato-curioso color-rosa aparicion">
-        <span class="dato-icono">🐾</span>
-        <h4>Puma Patagónico</h4>
-        <p>Es el felino más grande de Chile y el rey de la Patagonia. A pesar de su tamaño, no ruge como un león, sino que ronronea como un gatito gigante. ¡Son increíbles saltadores!</p>
-      </div>
-      <div class="dato-curioso color-oceano aparicion">
-        <span class="dato-icono">🦙</span>
-        <h4>Guanaco</h4>
-        <p>Es un pariente salvaje de las llamas. Viven en grandes manadas en la estepa de Punta Arenas y pueden correr rapidísimo (¡hasta 60 km/h!) para escapar de los pumas.</p>
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/puma.png" alt="Puma"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐆 El gran cazador</div>
+            <h3 class="tarjeta-titulo">Puma</h3>
+            <p class="tarjeta-texto">El puma es el felino más grande de Chile. Es un excelente saltador y corre muy rápido. Su pelaje es de color café o gris.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('El puma es el felino más grande de Chile. Es un excelente saltador y corre muy rápido. Su pelaje es de color café o gris.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/guanaco.png" alt="Guanaco"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦙 Camélido andino</div>
+            <h3 class="tarjeta-titulo">Guanaco</h3>
+            <p class="tarjeta-texto">El guanaco vive en la estepa y la montaña. Puede correr a 50 km/h y saltar cercos. Su lana es muy suave.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('El guanaco vive en la estepa y la montaña. Puede correr muy rápido y saltar cercos. Su lana es muy suave.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/fauna/zorro-culpeo.png" alt="Zorro Culpeo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦊 Zorro grande</div>
+            <h3 class="tarjeta-titulo">Zorro Culpeo</h3>
+            <p class="tarjeta-texto">Es el zorro más grande de Chile. Tiene patas rojizas y una larga cola peluda. Caza conejos y pequeños roedores.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Zorro Culpeo. Es el zorro más grande de Chile. Tiene patas rojizas y una larga cola peluda. Caza conejos y pequeños roedores.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/fauna/zorro-chilla.png" alt="Zorro Chilla"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦊 Zorro pequeño</div>
+            <h3 class="tarjeta-titulo">Zorro Chilla</h3>
+            <p class="tarjeta-texto">Más pequeño que el culpeo. Es de color grisáceo y habita en los valles. Es muy ágil e inteligente.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Zorro Chilla. Más pequeño que el culpeo. Es de color grisáceo y habita en los valles. Es muy ágil e inteligente.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/huemul.png" alt="Huemul"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦌 Ciervo patagónico</div>
+            <h3 class="tarjeta-titulo">Huemul</h3>
+            <p class="tarjeta-texto">Es un ciervo nativo que está en nuestro escudo nacional. Vive en la cordillera nevada y está en peligro de extinción.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Huemul. Es un ciervo nativo que está en nuestro escudo nacional. Vive en la cordillera nevada y está en peligro de extinción.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/pudu.png" alt="Pudú"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦌 El más pequeñito</div>
+            <h3 class="tarjeta-titulo">Pudú</h3>
+            <p class="tarjeta-texto">¡Es uno de los ciervos más pequeños del mundo! Se esconde entre los arbustos para protegerse de los depredadores.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pudú. ¡Es uno de los ciervos más pequeños del mundo! Se esconde entre los arbustos para protegerse de los depredadores.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/chingue.png" alt="Chingue"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦨 Zorrillo apestoso</div>
+            <h3 class="tarjeta-titulo">Chingue</h3>
+            <p class="tarjeta-texto">El chingue es nuestro zorrillo. Cuando se asusta, levanta la cola y lanza un líquido que huele muy muy mal.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('El chingue es nuestro zorrillo. Cuando se asusta, levanta la cola y lanza un líquido que huele muy muy mal.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/armadillo.png" alt="Armadillo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🛡️ Armadura natural</div>
+            <h3 class="tarjeta-titulo">Armadillo</h3>
+            <p class="tarjeta-texto">También conocido como peludo o mulita. Tiene una coraza dura en su espalda para protegerse de los ataques.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Armadillo. También conocido como peludo o mulita. Tiene una coraza dura en su espalda para protegerse de los ataques.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/gato-geoffroy.png" alt="Gato de Geoffroy"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐆 Gato salvaje</div>
+            <h3 class="tarjeta-titulo">Gato de Geoffroy</h3>
+            <p class="tarjeta-texto">Un hermoso gato salvaje manchado que vive en los bosques patagónicos. Es solitario y caza durante la noche.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Gato de Geoffroy. Un hermoso gato salvaje manchado que vive en los bosques patagónicos. Es solitario y caza durante la noche.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/lagartija-sarmiento.png" alt="Lagartija de Sarmiento"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦎 Reptil local</div>
+            <h3 class="tarjeta-titulo">Lagartija de Sarmiento</h3>
+            <p class="tarjeta-texto">En invierno hiberna escondida bajo las piedras. Lo asombroso es que cría sus huevecillos dentro de su barriguita.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Lagartija de Sarmiento. En invierno hiberna escondida bajo las piedras. Lo asombroso es que cría sus huevecillos dentro de su barriguita.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/fauna/murcielago-orejas.png" alt="Murciélago Orejudo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦇 Acróbata nocturno</div>
+            <h3 class="tarjeta-titulo">Murciélago Orejudo</h3>
+            <p class="tarjeta-texto">Vuela de noche cazando polillas. Usa el sonido como un radar para no chocar y encontrar su comida.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Murciélago Orejudo. Vuela de noche cazando polillas. Usa el sonido como un radar para no chocar y encontrar su comida.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/monito-monte.png" alt="Monito del Monte"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐒 Fósil viviente</div>
+            <h3 class="tarjeta-titulo">Monito del Monte</h3>
+            <p class="tarjeta-texto">No es un mono, es un marsupial pequeñito (como los canguros). Lleva a sus crías en una bolsita en su barriga.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Monito del Monte. No es un mono, es un marsupial pequeñito, familiar de los canguros. Lleva a sus crías en una bolsita en su barriga.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/coipo.png" alt="Coipo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦦 Nadador experto</div>
+            <h3 class="tarjeta-titulo">Coipo</h3>
+            <p class="tarjeta-texto">Es un roedor gigante que vive en los lagos. Tiene patas palmeadas como los patos para nadar súper rápido.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Coipo. Es un roedor gigante que vive en los lagos. Tiene patas palmeadas como los patos para nadar súper rápido.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/fauna/tuco-tuco.png" alt="Tuco-Tuco"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐹 Excavador</div>
+            <h3 class="tarjeta-titulo">Tuco-Tuco</h3>
+            <p class="tarjeta-texto">Vive bajo tierra haciendo túneles. Se llama así porque hace un ruido que suena "tuc-tuc-tuc" bajo la tierra.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tuco-Tuco. Vive bajo tierra haciendo túneles. Se llama así porque hace un ruido que suena tuc tuc tuc bajo la tierra.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/vizcacha.png" alt="Vizcacha"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐇 Conejo andino</div>
+            <h3 class="tarjeta-titulo">Vizcacha</h3>
+            <p class="tarjeta-texto">Parece un conejo con cola de ardilla. Le encanta tomar sol sobre las grandes rocas en las montañas altas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Vizcacha. Parece un conejo con cola de ardilla. Le encanta tomar sol sobre las grandes rocas en las montañas altas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/gato-colocolo.png" alt="Gato Colocolo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐈 Felino misterioso</div>
+            <h3 class="tarjeta-titulo">Gato Colocolo</h3>
+            <p class="tarjeta-texto">Un gato muy tímido con pelaje grueso. Vive en la alta cordillera y es muy difícil de ver en la naturaleza.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Gato Colocolo. Un gato muy tímido con pelaje grueso. Vive en la alta cordillera y es muy difícil de ver en la naturaleza.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/quirquincho.png" alt="Quirquincho"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🛡️ Armadillo peludo</div>
+            <h3 class="tarjeta-titulo">Quirquincho</h3>
+            <p class="tarjeta-texto">Familiar del armadillo. Puede hacerse una bolita perfecta cuando se siente en peligro, quedando protegido.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Quirquincho. Familiar del armadillo. Puede hacerse una bolita perfecta cuando se siente en peligro, quedando protegido por su coraza.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/fauna/zorrillo-patagonico.png" alt="Zorrillo Patagónico"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦨 Cola blanca</div>
+            <h3 class="tarjeta-titulo">Zorrillo Patagónico</h3>
+            <p class="tarjeta-texto">Se pasea por la estepa de noche. A pesar de su olor, es un gran controlador de plagas porque come muchos insectos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Zorrillo Patagónico. Se pasea por la estepa de noche. A pesar de su olor, es un gran controlador de plagas porque come muchos insectos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/huroncito.png" alt="Huroncito Patagónico"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦦 Pequeño cazador</div>
+            <h3 class="tarjeta-titulo">Huroncito Patagónico</h3>
+            <p class="tarjeta-texto">Largo, delgadito y muy veloz. Entra por los agujeros de otros animales buscando comida en la estepa.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Huroncito Patagónico. Largo, delgadito y muy veloz. Entra por los agujeros de otros animales buscando comida en la estepa.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/fauna/sapito-cuatro-ojos.png" alt="Sapito de 4 Ojos"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🐸 Anfibio engañoso</div>
+            <h3 class="tarjeta-titulo">Sapito de 4 Ojos</h3>
+            <p class="tarjeta-texto">No tiene 4 ojos de verdad. Tiene dos manchas que parecen ojos en sus ancas para asustar a los depredadores.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Sapito de 4 Ojos. No tiene 4 ojos de verdad. Tiene dos manchas que parecen ojos en sus piernas traseras para asustar a los depredadores.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
@@ -108,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -119,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -133,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>

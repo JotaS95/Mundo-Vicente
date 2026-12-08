@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>🎮 Zona de Juegos — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=3">
   <style>
     .juegos-hero {
       background: linear-gradient(135deg, #7B1FA2 0%, #E91E63 50%, #FF5722 100%);
@@ -105,6 +105,52 @@
       font-size: 1.05rem;
       margin-bottom: 40px;
     }
+
+    /* Estilos del Contenedor de Juego Activo */
+    #juegoActivoContainer {
+      background: white;
+      border-radius: 30px;
+      padding: 30px;
+      box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+      max-width: 1000px;
+      margin: 0 auto;
+      min-height: 600px;
+      position: relative;
+      animation: fadeIn 0.4s ease-out;
+    }
+
+    .btn-cerrar-juego {
+      background: #f44336;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-family: var(--font-principal);
+      font-weight: 800;
+      font-size: 1.1rem;
+      cursor: pointer;
+      margin-bottom: 20px;
+      transition: transform 0.2s, background 0.2s;
+      box-shadow: 0 4px 10px rgba(244, 67, 54, 0.3);
+    }
+    .btn-cerrar-juego:hover {
+      transform: scale(1.05);
+      background: #d32f2f;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    #juegoCanvas {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
   </style>
 </head>
 <body>
@@ -119,6 +165,7 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
@@ -126,8 +173,7 @@
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html" class="nav-activo"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html" class="nav-activo"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
@@ -147,29 +193,130 @@
 <!-- ========== TARJETAS DE JUEGOS ========== -->
 <section class="juegos-seccion">
   <h2 class="juegos-titulo-seccion">¿A qué jugamos hoy?</h2>
-  <p class="juegos-subtitulo-seccion">¡Dos juegos increíbles esperan por ti!</p>
+  <p class="juegos-subtitulo-seccion">¡Quince aventuras increíbles te esperan, Vicente!</p>
 
-  <div class="juegos-grid">
+  <!-- Contenedor del Menú Principal de Juegos -->
+  <div class="juegos-grid" id="juegosGrid">
 
-    <!-- Quiz -->
-    <a href="quiz/index.html" class="juego-card juego-card-quiz">
-      <div class="juego-card-emoji">🧠</div>
-      <div class="juego-card-titulo">Quiz + Números</div>
-      <div class="juego-card-desc">¡Pon a prueba todo lo que sabes sobre animales y naturaleza! Responde preguntas y gana estrellas.</div>
+    <div class="juego-card" style="background: linear-gradient(135deg, #FF9800, #FFC107);" onclick="abrirJuego('pizarra')">
+      <div class="juego-card-emoji">🎨</div>
+      <div class="juego-card-titulo">Pizarra Mágica</div>
+      <div class="juego-card-desc">¡Dibuja, pinta y cumple divertidas misiones secretas!</div>
       <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
-    </a>
+    </div>
 
-    <!-- Memory -->
-    <a href="memory/index.html" class="juego-card juego-card-memory">
-      <div class="juego-card-emoji">🃏</div>
-      <div class="juego-card-titulo">Juego Memory</div>
-      <div class="juego-card-desc">¡Encuentra las parejas de animales! Usa tu memoria y trata de hacerlo con la menor cantidad de movimientos.</div>
+    <div class="juego-card" style="background: linear-gradient(135deg, #E91E63, #F48FB1);" onclick="abrirJuego('dados')">
+      <div class="juego-card-emoji">🎲</div>
+      <div class="juego-card-titulo">Suma de Dados</div>
+      <div class="juego-card-desc">¡Cuenta los puntos y suma los dados gigantes!</div>
       <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
-    </a>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #4CAF50, #8BC34A);" onclick="abrirJuego('parejas')">
+      <div class="juego-card-emoji">🔗</div>
+      <div class="juego-card-titulo">Uniendo Parejas</div>
+      <div class="juego-card-desc">¡Une las palabras que riman o las cosas que van juntas!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #9C27B0, #E040FB);" onclick="abrirJuego('adivinanzas')">
+      <div class="juego-card-emoji">🤔</div>
+      <div class="juego-card-titulo">Adivinanzas</div>
+      <div class="juego-card-desc">¡Escucha con atención y adivina la respuesta correcta!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #2196F3, #03A9F4);" onclick="abrirJuego('silabas')">
+      <div class="juego-card-emoji">👏</div>
+      <div class="juego-card-titulo">Contador de Sílabas</div>
+      <div class="juego-card-desc">¡Aplaude con cada sílaba y adivina cuántas son!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #F44336, #FF8A65);" onclick="abrirJuego('letras')">
+      <div class="juego-card-emoji">🔤</div>
+      <div class="juego-card-titulo">Detective de Letras</div>
+      <div class="juego-card-desc">¡Encuentra el animal u objeto que empieza con la letra correcta!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #00BCD4, #80DEEA);" onclick="abrirJuego('laberinto')">
+      <div class="juego-card-emoji">🧀</div>
+      <div class="juego-card-titulo">El Laberinto</div>
+      <div class="juego-card-desc">¡Guía al pequeño animal hasta su rica comida!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #E91E63, #880E4F);" onclick="abrirJuego('completar-silaba')">
+      <div class="juego-card-emoji">🔡</div>
+      <div class="juego-card-titulo">Completar la Sílaba</div>
+      <div class="juego-card-desc">¡Descubre qué sílaba falta para formar la palabra completa!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #FF5722, #BF360C);" onclick="abrirJuego('contar-objetos')">
+      <div class="juego-card-emoji">🔢</div>
+      <div class="juego-card-titulo">¡Cuenta y Adivina!</div>
+      <div class="juego-card-desc">¡Cuenta todos los objetos y elige el número correcto!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #673AB7, #311B92);" onclick="abrirJuego('ordenar-silabas')">
+      <div class="juego-card-emoji">📝</div>
+      <div class="juego-card-titulo">Ordenar Sílabas</div>
+      <div class="juego-card-desc">¡Toca las sílabas en el orden correcto para armar la palabra!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #00897B, #004D40);" onclick="abrirJuego('que-falta')">
+      <div class="juego-card-emoji">🔍</div>
+      <div class="juego-card-titulo">¿Qué número falta?</div>
+      <div class="juego-card-desc">¡Observa el patrón de la secuencia y encuentra el número que falta!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #1565C0, #0D47A1);" onclick="abrirJuego('mayus-minus')">
+      <div class="juego-card-emoji">🔤</div>
+      <div class="juego-card-titulo">Mayúscula y Minúscula</div>
+      <div class="juego-card-desc">¡Une cada letra GRANDE con su letra pequeña correspondiente!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #F57F17, #E65100);" onclick="abrirJuego('mayor-menor')">
+      <div class="juego-card-emoji">⚖️</div>
+      <div class="juego-card-titulo">Mayor o Menor</div>
+      <div class="juego-card-desc">¡Compara los números y elige el símbolo correcto!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #6D4C41, #3E2723);" onclick="abrirJuego('intruso')">
+      <div class="juego-card-emoji">🧩</div>
+      <div class="juego-card-titulo">El Intruso</div>
+      <div class="juego-card-desc">¡Encuentra el que NO pertenece al grupo!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
+
+    <div class="juego-card" style="background: linear-gradient(135deg, #7B1FA2, #4A148C);" onclick="abrirJuego('vocal')">
+      <div class="juego-card-emoji">🗣️</div>
+      <div class="juego-card-titulo">Adivina la Vocal</div>
+      <div class="juego-card-desc">¡Descubre qué vocal A E I O U falta en la palabra!</div>
+      <div class="juego-card-btn">¡Jugar ahora! ➡️</div>
+    </div>
 
   </div>
+
+
+  <!-- Contenedor del Juego Activo (Oculto por defecto) -->
+  <div id="juegoActivoContainer" style="display: none;">
+    <button class="btn-cerrar-juego" onclick="cerrarJuego()">⬅️ Volver a los Juegos</button>
+    <div id="juegoCanvas">
+      <!-- Aquí se inyectará el HTML de cada minijuego -->
+    </div>
+  </div>
+
 </section>
 
+<!-- Scripts al final del body -->
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
     <path fill="#FF7043" d="M0,30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 L1440,0 L0,0 Z"></path>
@@ -205,6 +352,7 @@
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
 
+<script src="juegos.js"></script>
 <script src="../script.js"></script>
 </body>
 </html>

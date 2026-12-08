@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🌿 Flora — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Flora</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -18,98 +18,301 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
-      <li><a href="../flora/index.html" class="nav-activo"><span class="nav-emoji">🌿</span> Flora</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
+      <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
       <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== FLORA NATIVA ========== -->
-<section class="seccion seccion-flora" id="flora">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🌿</span> Flora de la Patagonia <span class="emoji-titulo">🍂</span>
-    </h2>
-    <p class="seccion-subtitulo">Las plantas más resistentes del mundo crecen aquí, soportando vientos de más de 100 km/h</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #aed581 0%, #558b2f 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">Flora Magallánica</h1>
+    <p class="hero-subtitulo">Descubre las hermosas plantas de la región</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Flora. Aquí aprenderás sobre las plantas y flores que crecen en Magallanes.', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-info">
-        <h3>🌿 Bosques de Lenga y Coigüe</h3>
-        <p>Los bosques nativos de Punta Arenas están formados principalmente por lengas y coigües de Magallanes. En otoño, las lengas se visten de rojo, naranja y dorado, creando paisajes espectaculares.</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🍂</span>
-          <div class="dato-texto"><strong>La Lenga</strong> puede crecer hasta 30 metros de alto. Sus hojas cambian de color en otoño como un arcoíris natural.</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🫐</span>
-          <div class="dato-texto"><strong>El Calafate</strong> tiene frutos morados deliciosos. La leyenda dice que quien come calafate, siempre regresará a la Patagonia.</div>
-        </div>
-      </div>
-      <div class="destacada-imagen">
-        <img src="../img/flora/flora-punta-arenas.png" alt="Flora nativa de Punta Arenas">
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="tarjeta-grid" style="margin-top:50px;">
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/flora/flora-notro.png" alt="Notro en flor"></div>
-        <div class="tarjeta-cuerpo">
-          <div class="tarjeta-etiqueta">🔴 Flor nativa</div>
-          <h3 class="tarjeta-titulo">El Notro (Ciruelillo)</h3>
-          <p class="tarjeta-texto">Es un árbol que se llena de flores rojas brillantes en primavera. Crece en los bordes de los bosques y cerca de ríos. ¡Es como un semáforo rojo natural en medio del verde!</p>
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/calafate.png" alt="Calafate"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🫐 Fruto dulce</div>
+            <h3 class="tarjeta-titulo">Calafate</h3>
+            <p class="tarjeta-texto">Un arbusto con espinas y flores amarillas. Da unos frutos morados deliciosos. ¡La leyenda dice que si comes calafate, volverás a Magallanes!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Calafate. Un arbusto con espinas y flores amarillas. Da unos frutos morados deliciosos. ¡La leyenda dice que si comes calafate, volverás a Magallanes!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/flora/flora-musgos.png" alt="Musgos y líquenes"></div>
-        <div class="tarjeta-cuerpo">
-          <div class="tarjeta-etiqueta">🟢 Bosque mágico</div>
-          <h3 class="tarjeta-titulo">Musgos y Líquenes</h3>
-          <p class="tarjeta-texto">Los bosques patagónicos están cubiertos de musgos esponjosos verde esmeralda y líquenes que cuelgan de las ramas como barbas de duende. ¡Parecen bosques de cuentos de hadas!</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/michay.png" alt="Michay"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌼 Flores doradas</div>
+            <h3 class="tarjeta-titulo">Michay</h3>
+            <p class="tarjeta-texto">Primo del calafate. También tiene espinas y hermosas flores amarillas. Sus frutitos son más alargados y un poco amargos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Michay. Primo del calafate. También tiene espinas y hermosas flores amarillas. Sus frutitos son más alargados y un poco amargos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/flora/flora-michay.JPG" alt="Michay"></div>
-        <div class="tarjeta-cuerpo">
-          <div class="tarjeta-etiqueta">🟡 Con espinas</div>
-          <h3 class="tarjeta-titulo">El Michay</h3>
-          <p class="tarjeta-texto">Este arbusto tiene espinas largas y flores amarillas como campanas pequeñas. Sus frutos azules son alimento para los pájaros. ¡Es una planta guerrera que sobrevive al frío extremo!</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/frutilla-silvestre.png" alt="Frutilla Silvestre"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🍓 Rica frutilla</div>
+            <h3 class="tarjeta-titulo">Frutilla Silvestre</h3>
+            <p class="tarjeta-texto">Una plantita pequeña que crece cerca del suelo. Da frutillas muy dulces y sabrosas que a todos los pajaritos les gustan.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Frutilla Silvestre. Una plantita pequeña que crece cerca del suelo. Da frutillas muy dulces y sabrosas que a todos los pajaritos les gustan.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/flora/flora-calafate.jpg" alt="Fruto del Calafate"></div>
-        <div class="tarjeta-cuerpo">
-          <div class="tarjeta-etiqueta">🟣 Fruto dulce</div>
-          <h3 class="tarjeta-titulo">El Calafate</h3>
-          <p class="tarjeta-texto">Un arbusto con espinas y flores amarillas que da unos frutos de color oscuro muy dulces. Dicen que si comes frutos de este arbusto en la Patagonia... ¡siempre volverás allí!</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/zarzaparrilla.png" alt="Zarzaparrilla"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🍒 Bayas rojas</div>
+            <h3 class="tarjeta-titulo">Zarzaparrilla</h3>
+            <p class="tarjeta-texto">Es una enredadera que tiene flores pequeñitas. En verano se llena de frutitos rojos y transparentes muy jugosos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Zarzaparrilla. Es una enredadera que tiene flores pequeñitas. En verano se llena de frutitos rojos y transparentes muy jugosos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/flora/flora-frutilla.jpeg" alt="Frutilla silvestre"></div>
-        <div class="tarjeta-cuerpo">
-          <div class="tarjeta-etiqueta">🍓 Pequeña pero rica</div>
-          <h3 class="tarjeta-titulo">Frutilla Silvestre</h3>
-          <p class="tarjeta-texto">Una plantita pequeñita que crece casi pegada al suelo. En verano da unas frutillas muy chicas que esconden el sabor más dulce e intenso que un niño pueda probar jamás en el bosque.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/mata-verde.png" alt="Mata Verde"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌿 Arbusto resistente</div>
+            <h3 class="tarjeta-titulo">Mata Verde</h3>
+            <p class="tarjeta-texto">Un arbusto que siempre está verde, incluso en invierno bajo la nieve. Crece mucho en la estepa patagónica.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Mata Verde. Un arbusto que siempre está verde, incluso en invierno bajo la nieve. Crece mucho en la estepa patagónica.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
-      </div>
-      <div class="tarjeta aparicion">
-        <div class="tarjeta-imagen"><img src="../img/flora/flora-chocho.jpg" alt="Chochos patagónicos"></div>
-        <div class="tarjeta-cuerpo">
-          <div class="tarjeta-etiqueta">🌸 Varitas mágicas</div>
-          <h3 class="tarjeta-titulo">Los Chochos (Lupinos)</h3>
-          <p class="tarjeta-texto">Son flores altas y coloridas que adornan los caminos de la Patagonia en verano. ¡Tienen un tallo tan largo que parecen varitas mágicas cubiertas de campanitas moradas, rosadas y azules!</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/romerillo.png" alt="Romerillo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌼 Flores blancas</div>
+            <h3 class="tarjeta-titulo">Romerillo</h3>
+            <p class="tarjeta-texto">Un arbusto hermoso que parece tener hojitas de pino. En verano se llena de muchísimas flores blancas que huelen rico.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Romerillo. Un arbusto hermoso que parece tener hojitas de pino. En verano se llena de muchísimas flores blancas que huelen rico.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
         </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/chaura.png" alt="Chaura"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🍎 Manzanitas</div>
+            <h3 class="tarjeta-titulo">Chaura</h3>
+            <p class="tarjeta-texto">Tiene frutos que parecen mini manzanitas de color blanco, rosado o rojo. ¡Son el postre favorito de muchos pájaros!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chaura. Tiene frutos que parecen mini manzanitas de color blanco, rosado o rojo. ¡Son el postre favorito de muchos pájaros!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/mutilla.png" alt="Murtilla"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🍓 Olorosa y dulce</div>
+            <h3 class="tarjeta-titulo">Murtilla</h3>
+            <p class="tarjeta-texto">Sus hojitas huelen muy bien cuando las frotas. Da un fruto rojo y dulce que se usa para hacer mermeladas deliciosas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Murtilla. Sus hojitas huelen muy bien cuando las frotas. Da un fruto rojo y dulce que se usa para hacer mermeladas deliciosas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/nalca.png" alt="Nalca (Pangue)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">☂️ Hojas gigantes</div>
+            <h3 class="tarjeta-titulo">Nalca (Pangue)</h3>
+            <p class="tarjeta-texto">¡Tiene hojas inmensas que puedes usar como paraguas si llueve! Su tallo se puede comer y es un poco ácido.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Nalca o Pangue. ¡Tiene hojas inmensas que puedes usar como paraguas si llueve! Su tallo se puede comer y es un poco ácido.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/diguene.png" alt="Digüeñe"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🍄 Hongo del roble</div>
+            <h3 class="tarjeta-titulo">Digüeñe</h3>
+            <p class="tarjeta-texto">No es una planta, es un hongo redondito y blanco que crece en las ramas de los robles y ñirres en primavera.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Digüeñe. No es una planta, es un hongo redondito y blanco que crece en las ramas de los robles y ñirres en primavera.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/copihue.png" alt="Copihue"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌺 Flor Nacional</div>
+            <h3 class="tarjeta-titulo">Copihue</h3>
+            <p class="tarjeta-texto">Es una enredadera que da una hermosa flor roja en forma de campana. Es la flor nacional de Chile.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Copihue. Es una enredadera que da una hermosa flor roja en forma de campana. Es la flor nacional de Chile.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/llareta.png" alt="Llareta"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🪨 Planta roca</div>
+            <h3 class="tarjeta-titulo">Llareta</h3>
+            <p class="tarjeta-texto">Parece una enorme piedra cubierta de musgo verde, pero en realidad es un arbusto muy duro que crece pegado al suelo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Llareta. Parece una enorme piedra cubierta de musgo verde, pero en realidad es un arbusto muy duro que crece pegado al suelo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/flora/chilco.png" alt="Chilco"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌸 Pendientes de reina</div>
+            <h3 class="tarjeta-titulo">Chilco</h3>
+            <p class="tarjeta-texto">Sus hermosas flores rojas y moradas cuelgan hacia abajo como si fueran zarcillos. A los picaflores les encantan.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chilco. Sus hermosas flores rojas y moradas cuelgan hacia abajo como si fueran zarcillos. A los picaflores les encantan.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/coiron.png" alt="Coirón"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌾 Pasto duro</div>
+            <h3 class="tarjeta-titulo">Coirón</h3>
+            <p class="tarjeta-texto">Es el pasto amarillo y duro que cubre casi toda la estepa patagónica. Es el alimento principal de los guanacos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Coirón. Es el pasto amarillo y duro que cubre casi toda la estepa patagónica. Es el alimento principal de los guanacos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/musgo-sphagnum.png" alt="Musgo Pompon"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🧽 Esponja natural</div>
+            <h3 class="tarjeta-titulo">Musgo Pompon</h3>
+            <p class="tarjeta-texto">Un musgo que crece en las turberas (humedales). Es capaz de guardar hasta 20 veces su peso en agua, como una esponja.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Musgo Pompón. Un musgo que crece en los humedales. Es capaz de guardar muchísima agua, funcionando como una enorme esponja natural.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../img/flora/notro.png" alt="Notro"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🔥 Fuego verde</div>
+            <h3 class="tarjeta-titulo">Notro</h3>
+            <p class="tarjeta-texto">Un arbusto que en primavera se llena de racimos de flores rojo intenso que parecen llamitas de fuego.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Notro. Un arbusto que en primavera se llena de racimos de flores rojo intenso que parecen llamitas de fuego.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/orquidea-patagonica.png" alt="Orquídea Patagónica"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌷 Flor elegante</div>
+            <h3 class="tarjeta-titulo">Orquídea Patagónica</h3>
+            <p class="tarjeta-texto">Sí, ¡hay orquídeas en la Patagonia! Son pequeñitas, blancas y con puntitos morados o amarillos. Crecen en el suelo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Orquídea Patagónica. ¡Hay orquídeas en la Patagonia! Son pequeñitas, blancas y con puntitos morados o amarillos. Crecen en el suelo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/paramela.png" alt="Paramela"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌿 Aroma del sur</div>
+            <h3 class="tarjeta-titulo">Paramela</h3>
+            <p class="tarjeta-texto">Un arbusto que perfuma toda la estepa con un olor dulce. Tiene flores amarillas y hojitas muy chiquitas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Paramela. Un arbusto que perfuma toda la estepa con un olor dulce. Tiene flores amarillas y hojitas muy chiquitas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/amancay.png" alt="Amancay"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌼 Flor dorada</div>
+            <h3 class="tarjeta-titulo">Amancay</h3>
+            <p class="tarjeta-texto">Una flor preciosa de color amarillo con rayitas naranjas que cubre los campos en primavera como una alfombra.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Amancay. Una flor preciosa de color amarillo con rayitas naranjas que cubre los campos en primavera como una alfombra.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/flora/mata-negra.png" alt="Mata Negra"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🌑 Leña fuerte</div>
+            <h3 class="tarjeta-titulo">Mata Negra</h3>
+            <p class="tarjeta-texto">Un arbusto de ramas muy oscuras y retorcidas. Es súper resistente al fuerte viento de Magallanes.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Mata Negra. Un arbusto de ramas muy oscuras y retorcidas. Es súper resistente al fuerte viento de Magallanes.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
 </section>
-
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -117,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -128,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -142,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>

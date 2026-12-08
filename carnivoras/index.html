@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🪴 Carnívoras — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Plantas Carnívoras</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -12,150 +12,307 @@
 <nav class="nav-principal" id="nav">
   <div class="nav-contenido">
     <a href="../index.html" class="nav-logo">
-      <img src="../img/png-pepe.png" alt="Pepe">
+      <img src="../img/general/png-pepe.png" alt="Pepe">
       <span class="nav-logo-texto">Mundo de Vicente</span>
     </a>
+    <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
-      <li><a href="../carnivoras/index.html" class="nav-activo"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
+      <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
       <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== PLANTAS CARNÍVORAS ========== -->
-<section class="seccion seccion-carnivoras" id="carnivoras">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🪴</span> Plantas Carnívoras <span class="emoji-titulo">🪰</span>
-    </h2>
-    <p class="seccion-subtitulo">¡Plantas que comen insectos! Son como los dinosaurios del mundo vegetal</p>
-    <p class="seccion-subtitulo">El mundo tiene cientos de plantas que atrapan animales de formas sorprendentes</p>
-
-    <div class="destacada-layout aparicion">
-      <div class="destacada-imagen">
-        <img src="../img/planta-carnivora.png" alt="Venus atrapamoscas">
-      </div>
-      <div class="destacada-info">
-        <h3>🪴 Venus Atrapamoscas</h3>
-        <p>¡La planta carnívora más famosa del mundo! Tiene hojas que parecen bocas con dientes. Cuando un insecto toca los pelitos dentro de la trampa, ¡las hojas se cierran en menos de medio segundo!</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">⚡</span>
-          <div class="dato-texto"><strong>¡Súper rápida!</strong> Su trampa se cierra en solo 0.3 segundos. Es uno de los movimientos más rápidos del reino vegetal.</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🧠</span>
-          <div class="dato-texto"><strong>¡Inteligente!</strong> La trampa necesita que el insecto toque 2 pelos diferentes para cerrarse. Así no se cierra por accidente con una gota de lluvia.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="datos-curiosos-grid" style="margin-top:50px;">
-      <div class="dato-curioso color-hierba aparicion">
-        <span class="dato-icono"><img src="../img/Nepenthes.jfif" alt="Planta Jarra" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Planta Jarra (Nepenthes)</h4>
-        <p>Tiene hojas en forma de jarra llenas de líquido pegajoso. Los insectos resbalan y caen adentro. ¡Algunas son tan grandes que pueden atrapar ratones!</p>
-      </div>
-      <div class="dato-curioso color-rosa aparicion">
-        <span class="dato-icono"><img src="../img/Drosera (Rocío del Sol).jfif" alt="Drosera" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Drosera (Rocío del Sol)</h4>
-        <p>Tiene tentáculos con gotitas brillantes que parecen rocío pero son pegamento natural. Los insectos quedan pegados y la planta los envuelve lentamente. ¡Existe en Chile!</p>
-      </div>
-      <div class="dato-curioso color-lavanda aparicion">
-        <span class="dato-icono"><img src="../img/Sarracenia.webp" alt="Sarracenia" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Sarracenia</h4>
-        <p>Parece una trompeta colorida. Los insectos entran atraídos por su néctar dulce y resbalan por las paredes lisas hasta el fondo donde son digeridos.</p>
-      </div>
-      <div class="dato-curioso color-cielo aparicion">
-        <!-- 📥 img/pinguicula.jpg -->
-        <span class="dato-icono"><img src="../img/pinguicula.jpg" alt="Pinguicula" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Pinguicula (Grasilla)</h4>
-        <p>Sus hojas están cubiertas de un pegamento invisible. Cuando un mosquito las toca, queda atrapado. La planta lo digiere lentamente. ¡También florece con flores moradas muy bonitas!</p>
-      </div>
-      <div class="dato-curioso color-coral aparicion">
-        <!-- 📥 img/darlingtonia.jpg -->
-        <span class="dato-icono"><img src="../img/darlingtonia.jpg" alt="Darlingtonia" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Darlingtonia (Lirio Cobra)</h4>
-        <p>¡Se llama lirio cobra porque parece la cabeza de una serpiente lista para atacar! Tiene una "lengua" bifurcada que confunde a los insectos haciéndoles creer que hay salida... ¡pero no la hay!</p>
-      </div>
-      <div class="dato-curioso color-sol aparicion">
-        <!-- 📥 img/heliamphora.jpg -->
-        <span class="dato-icono"><img src="../img/heliamphora.jpg" alt="Heliamphora" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Heliamphora</h4>
-        <p>Vive en las cumbres de las tepuyes de Venezuela, ¡como el mundo perdido de Jurassic Park! Es la planta jarra más primitiva del mundo. Tiene una espita natural para no llenarse con la lluvia.</p>
-      </div>
-      <div class="dato-curioso color-oceano aparicion">
-        <!-- 📥 img/utricularia.jpg -->
-        <span class="dato-icono"><img src="../img/utricularia.jpg" alt="Utricularia" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Utricularia (Lentibularia)</h4>
-        <p>¡Caza bajo el agua! Tiene bolsitas microscópicas que funcionan como aspiradoras. Cuando un animal diminuto roza la entrada, la bolsa se abre en 1/500 de segundo y lo succiona. ¡La trampa más rápida del planeta!</p>
-      </div>
-      <div class="dato-curioso color-turquesa aparicion">
-        <!-- 📥 img/cephalotus.jpg -->
-        <span class="dato-icono"><img src="../img/cephalotus.jpg" alt="Cephalotus" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Cephalotus follicularis</h4>
-        <p>¡Solo existe en un pequeño rincón de Australia! Sus jarras tienen dientes reales en el borde para que los insectos no puedan escapar. ¡Una rareza única en el planeta!</p>
-      </div>
-      <div class="dato-curioso color-lima aparicion">
-        <!-- 📥 img/byblis.jpg -->
-        <span class="dato-icono"><img src="../img/byblis.jpg" alt="Byblis" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Byblis (Planta Arcoíris)</h4>
-        <p>¡Sus pelos brillan con todos los colores del arcoíris bajo el sol! Los insectos quedan pegados pensando que las gotitas son agua. ¡Solo existe en Australia!</p>
-      </div>
-      <div class="dato-curioso color-hierba aparicion">
-        <!-- 📥 img/aldrovanda.jpg -->
-        <span class="dato-icono"><img src="../img/aldrovanda.jpg" alt="Aldrovanda" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Aldrovanda (Trampa de Agua)</h4>
-        <p>¡Es la Venus atrapamoscas acuática! Vive flotando en estanques y atrapa larvas bajo el agua. Su trampa se cierra en solo 0.02 segundos. ¡Más rápida que un parpadeo!</p>
-      </div>
-      <div class="dato-curioso color-rosa aparicion">
-        <!-- 📥 img/drosera-capensis.jpg -->
-        <span class="dato-icono"><img src="../img/drosera-capensis.jpg" alt="Drosera Capensis" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Drosera capensis (Rocío del Cabo)</h4>
-        <p>Sus hojas largas se enrollan lentamente alrededor del insecto como un abrazo. ¡Puede capturar insectos más grandes que ella misma! Viene del sur de África.</p>
-      </div>
-      <div class="dato-curioso color-coral aparicion">
-        <!-- 📥 img/dionaea-red.jpg -->
-        <span class="dato-icono"><img src="../img/dionaea-red.jpg" alt="Venus Roja" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Venus Roja (Red Dragon)</h4>
-        <p>¡Una Venus atrapamoscas completamente roja por dentro! Sus trampas rojas brillantes hacen que los insectos la confundan con una flor. ¡Una trampa perfecta y preciosa!</p>
-      </div>
-      <div class="dato-curioso color-lavanda aparicion">
-        <!-- 📥 img/stylidium.jpg -->
-        <span class="dato-icono"><img src="../img/stylidium.jpg" alt="Stylidium" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Stylidium (Planta Gatillo)</h4>
-        <p>¡Tiene un "gatillo" que golpea a los insectos como un resorte! No los digiere, pero los usa para transportar su polen. Es medio cazadora, medio tramposa. ¡La planta más lista de Australia!</p>
-      </div>
-      <div class="dato-curioso color-sol aparicion">
-        <!-- 📥 img/genlisea.jpg -->
-        <span class="dato-icono"><img src="../img/genlisea.jpg" alt="Genlisea" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Genlisea (Planta Sacacorchos)</h4>
-        <p>¡Sus trampas son espirales bajo tierra como un sacacorchos! Los organismos pequeñísimos entran por la espiral y no pueden salir porque los pelos apuntan hacia adentro. Nadie la ve cazar porque caza bajo el suelo. ¡Un ninja del mundo vegetal!</p>
-      </div>
-      <div class="dato-curioso color-oceano aparicion">
-        <!-- 📥 img/roridula.jpg -->
-        <span class="dato-icono"><img src="../img/roridula.jpg" alt="Roridula" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Roridula (La Tramposa Africana)</h4>
-        <p>¡Esta planta usa a otros animales para cazar! Atrapa insectos con su pegamento, pero no los digiere ella misma — tiene chinches especiales que viven en ella, comen los insectos y le devuelven los nutrientes con sus desechos. ¡Trabajan en equipo!</p>
-      </div>
-      <div class="dato-curioso color-cielo aparicion">
-        <!-- 📥 img/catopsis.jpg -->
-        <span class="dato-icono"><img src="../img/catopsis.jpg" alt="Catopsis" style="width:60px;height:60px;object-fit:cover;border-radius:10px;"></span>
-        <h4>Catopsis berteroniana</h4>
-        <p>¡Es una bromelia carnívora! Se parece a las plantas decorativas normales, pero acumula agua en el centro y tiene un polvo blanco que refleja la luz para atraer insectos. ¡Los insectos caen dentro y se ahogan sin que la planta haga nada!</p>
-      </div>
-    </div>
-
+<section class="hero-seccion" style="background: linear-gradient(135deg, #ab47bc 0%, #7b1fa2 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">Plantas Carnívoras</h1>
+    <p class="hero-subtitulo">¡Plantas que comen insectos! Son como dinosaurios del mundo vegetal</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Plantas Carnívoras. El mundo tiene cientos de plantas que atrapan insectos de formas sorprendentes.', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
   </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
 </section>
 
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/venus-atrapamoscas.png" alt="Venus Atrapamoscas"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🪴 Trampa rápida</div>
+            <h3 class="tarjeta-titulo">Venus Atrapamoscas</h3>
+            <p class="tarjeta-texto">¡La planta carnívora más famosa! Tiene hojas que parecen bocas. Se cierran muy rápido cuando un insecto las toca dos veces.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Venus Atrapamoscas. ¡La planta carnívora más famosa! Tiene hojas que parecen bocas. Se cierran muy rápido cuando un insecto las toca dos veces.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/planta-jarra.png" alt="Planta Jarra (Nepenthes)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🏺 Jarra mortal</div>
+            <h3 class="tarjeta-titulo">Planta Jarra (Nepenthes)</h3>
+            <p class="tarjeta-texto">Tiene hojas en forma de jarrón con un líquido pegajoso en el fondo. Los insectos resbalan y caen al agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Planta Jarra. Tiene hojas en forma de jarrón con un líquido pegajoso en el fondo. Los insectos resbalan y caen al agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/drosera.png" alt="Drosera (Rocío del Sol)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">💧 Pegamento falso</div>
+            <h3 class="tarjeta-titulo">Drosera (Rocío del Sol)</h3>
+            <p class="tarjeta-texto">Tiene tentáculos con gotitas que parecen rocío pero son pegamento natural. Los insectos quedan atrapados como en miel.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Drosera. Tiene tentáculos con gotitas que parecen rocío pero son pegamento natural. Los insectos quedan atrapados como en miel.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/sarracenia.png" alt="Sarracenia"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🎺 La trompeta</div>
+            <h3 class="tarjeta-titulo">Sarracenia</h3>
+            <p class="tarjeta-texto">Parece una trompeta colorida. Atrae a los insectos con néctar dulce, los cuales resbalan por sus paredes lisas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Sarracenia. Parece una trompeta colorida. Atrae a los insectos con néctar dulce, los cuales resbalan por sus paredes lisas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/pinguicula.png" alt="Pinguicula (Grasilla)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🌸 Hoja invisible</div>
+            <h3 class="tarjeta-titulo">Pinguicula (Grasilla)</h3>
+            <p class="tarjeta-texto">Sus hojas están cubiertas de un pegamento casi invisible. Cuando un mosquito se posa, queda atrapado sin saberlo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pinguicula. Sus hojas están cubiertas de un pegamento casi invisible. Cuando un mosquito se posa, queda atrapado sin saberlo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/lirio-cobra.png" alt="Lirio Cobra"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🐍 Parece serpiente</div>
+            <h3 class="tarjeta-titulo">Lirio Cobra</h3>
+            <p class="tarjeta-texto">¡Parece la cabeza de una serpiente cobra lista para atacar! Confunde a los insectos con "ventanas" falsas de luz.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Lirio Cobra. ¡Parece la cabeza de una serpiente cobra lista para atacar! Confunde a los insectos con ventanas falsas de luz.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/heliamphora.png" alt="Heliamphora"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🏔️ De la montaña</div>
+            <h3 class="tarjeta-titulo">Heliamphora</h3>
+            <p class="tarjeta-texto">Vive en lo alto de grandes montañas en Venezuela. Es una de las plantas carnívoras más antiguas del mundo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Heliamphora. Vive en lo alto de grandes montañas en Venezuela. Es una de las plantas carnívoras más antiguas del mundo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/utricularia.png" alt="Utricularia"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🫧 Aspiradora de agua</div>
+            <h3 class="tarjeta-titulo">Utricularia</h3>
+            <p class="tarjeta-texto">¡Caza bajo el agua! Tiene bolsitas microscópicas que succionan a los animalitos súper rápido, como una mini aspiradora.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Utricularia. ¡Caza bajo el agua! Tiene bolsitas microscópicas que succionan a los animalitos súper rápido, como una mini aspiradora.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/cephalotus.png" alt="Cephalotus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🦷 Jarra con dientes</div>
+            <h3 class="tarjeta-titulo">Cephalotus</h3>
+            <p class="tarjeta-texto">Sus jarritas tienen unos bordes con formas de dientes reales para que los insectos no puedan escapar. ¡Solo existe en Australia!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cephalotus. Sus jarritas tienen unos bordes con formas de dientes reales para que los insectos no puedan escapar. ¡Solo existe en Australia!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/byblis.png" alt="Byblis (Arcoíris)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🌈 Brillo mortal</div>
+            <h3 class="tarjeta-titulo">Byblis (Arcoíris)</h3>
+            <p class="tarjeta-texto">¡Sus pelos brillan con todos los colores del arcoíris bajo el sol! Los insectos quedan pegados buscando agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Byblis o Planta Arcoíris. ¡Sus pelos brillan con todos los colores del arcoíris bajo el sol! Los insectos quedan pegados buscando agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/aldrovanda.png" alt="Aldrovanda"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🌊 Venus acuática</div>
+            <h3 class="tarjeta-titulo">Aldrovanda</h3>
+            <p class="tarjeta-texto">¡Es la Venus atrapamoscas acuática! Vive flotando en el agua y su trampa se cierra en solo un segundo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Aldrovanda. ¡Es la Venus atrapamoscas acuática! Vive flotando en el agua y su trampa se cierra en solo un segundo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/drosera-capensis.png" alt="Drosera Capensis"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🤗 El abrazo fatal</div>
+            <h3 class="tarjeta-titulo">Drosera Capensis</h3>
+            <p class="tarjeta-texto">Sus hojas largas se enrollan lentamente alrededor del insecto como un abrazo. Viene del sur de África.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Drosera Capensis. Sus hojas largas se enrollan lentamente alrededor del insecto como un abrazo. Viene del sur de África.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/venus-roja.png" alt="Venus Roja"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🔴 Boca de dragón</div>
+            <h3 class="tarjeta-titulo">Venus Roja</h3>
+            <p class="tarjeta-texto">Una Venus completamente roja por dentro. Sus trampas rojas hacen que los insectos la confundan con una flor deliciosa.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Venus Roja. Una Venus completamente roja por dentro. Sus trampas rojas hacen que los insectos la confundan con una flor deliciosa.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/stylidium.png" alt="Stylidium (Gatillo)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🔫 Planta resorte</div>
+            <h3 class="tarjeta-titulo">Stylidium (Gatillo)</h3>
+            <p class="tarjeta-texto">¡Tiene un resorte que golpea a los insectos! Es medio cazadora y medio tramposa. Muy inteligente.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Planta Gatillo. ¡Tiene un resorte que golpea a los insectos! Es medio cazadora y medio tramposa. Muy inteligente.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/genlisea.png" alt="Genlisea"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🌀 Sacacorchos</div>
+            <h3 class="tarjeta-titulo">Genlisea</h3>
+            <p class="tarjeta-texto">¡Sus trampas son espirales escondidas bajo tierra! Nadie la ve cazar porque lo hace bajo la tierra como un ninja.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Genlisea. ¡Sus trampas son espirales escondidas bajo tierra! Nadie la ve cazar porque lo hace bajo la tierra como un ninja.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/roridula.png" alt="Roridula"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🤝 Trabajo en equipo</div>
+            <h3 class="tarjeta-titulo">Roridula</h3>
+            <p class="tarjeta-texto">Atrapa insectos con su pegamento, ¡pero deja que un insecto amigo se los coma! Luego absorbe los restos. Trabajan juntos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Roridula. Atrapa insectos con su pegamento, ¡pero deja que un insecto amigo se los coma! Luego absorbe los restos. Trabajan juntos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/catopsis.png" alt="Catopsis"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🍍 La resbalosa</div>
+            <h3 class="tarjeta-titulo">Catopsis</h3>
+            <p class="tarjeta-texto">Se parece a las piñas. Tiene un polvo blanco que brilla y hace que los insectos resbalen hacia el pozo de agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Catopsis. Se parece a las piñas. Tiene un polvo blanco que brilla y hace que los insectos resbalen hacia el pozo de agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/brocchinia.png" alt="Brocchinia"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">💦 Piscina mortal</div>
+            <h3 class="tarjeta-titulo">Brocchinia</h3>
+            <p class="tarjeta-texto">Junta agua de lluvia formando una mini piscina en su centro que huele muy dulce para atraer moscas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Brocchinia. Junta agua de lluvia formando una mini piscina en su centro que huele muy dulce para atraer moscas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/triphyophyllum.png" alt="Triphyophyllum"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🌿 La cambiante</div>
+            <h3 class="tarjeta-titulo">Triphyophyllum</h3>
+            <p class="tarjeta-texto">Es una planta trepadora gigante, pero solo cuando es jovencita saca hojas con pegamento para cazar.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Triphyophyllum. Es una planta trepadora gigante, pero solo cuando es jovencita saca hojas con pegamento para cazar.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/carnivoras/philcoxia.png" alt="Philcoxia"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ab47bc;color:#fff;">🏖️ Cazadora de arena</div>
+            <h3 class="tarjeta-titulo">Philcoxia</h3>
+            <p class="tarjeta-texto">Tiene hojitas del tamaño de una uña pegadas a la arena blanca que atrapan gusanitos subterráneos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Philcoxia. Tiene hojitas del tamaño de una uña pegadas a la arena blanca que atrapan gusanitos subterráneos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -163,24 +320,21 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
     <p>🌎Sigue explorando, aprendiendo y descubriendo el mundo 🌎</p>
     <p style="margin-top:15px; opacity:0.6;">🐻💛Pepe y tú son el mejor equipo de exploradores hijo 🐻💛<br>🐻💛Te amo mucho chancho🐻💛</p>
-    <img src="../img/png-pepe.png" alt="Pepe" class="footer-pepe">
+    <img src="../img/general/png-pepe.png" alt="Pepe" class="footer-pepe">
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
-  <img src="../img/png-pepe.png" alt="Pepe guía">
+  <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -188,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
 
-<script src="../script.js"></script>
 </body>
 </html>
-
-</body>
-</html>                                                                                                                                                                                         

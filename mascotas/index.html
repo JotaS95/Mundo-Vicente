@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🐱 Mascotas — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Mascotas</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -18,78 +18,301 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
       <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
       <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
-      <li><a href="../mascotas/index.html" class="nav-activo"><span class="nav-emoji">🐱</span> Mascotas</a></li>
+      <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== MASCOTAS ========== -->
-<section class="seccion seccion-mascotas" id="mascotas">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🐱</span> Todo sobre Gatos y Perros <span class="emoji-titulo">🐶</span>
-    </h2>
-    <p class="seccion-subtitulo">Nuestros mejores amigos peludos tienen secretos increíbles</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #ffca28 0%, #ff8f00 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">Nuestras Mascotas</h1>
+    <p class="hero-subtitulo">Los mejores amigos de Vicente</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Mascotas. Aquí están nuestros animalitos regalones que viven en casa.', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-imagen" style="min-height: 420px;">
-        <img src="../img/mascotas/gatos-perros.png" alt="Gato y perro" style="width:100%; height:100%; object-fit:cover; border-radius:20px;">
-      </div>
-      <div class="destacada-info">
-        <h3>🐾 Datos Asombrosos</h3>
-        <p>Los gatos y perros han vivido junto a los humanos durante miles de años. Cada uno tiene habilidades especiales que los hacen únicos.</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">👃</span>
-          <div class="dato-texto"><strong>Nariz de perro:</strong> Un perro tiene 300 millones de receptores de olor. ¡40 veces más que nosotros! Por eso son tan buenos rastreadores.</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">👁️</span>
-          <div class="dato-texto"><strong>Ojos de gato:</strong> Los gatos pueden ver en la oscuridad 6 veces mejor que los humanos. Sus pupilas se agrandan para captar más luz.</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🏆</span>
-          <div class="dato-texto"><strong>El perro más grande del mundo:</strong> ¡Zeus, un Gran Danés, medía 1,11 metros de alto parado en sus cuatro patas! Era tan alto que podía apoyar las patas delanteras sobre los hombros de un hombre adulto. ¡Como tener un pequeño caballo de mascota!</div>
-        </div>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">😬</span>
-          <div class="dato-texto"><strong>La mordida más fuerte:</strong> El Kangal Turco (Mastín) tiene la mordida más poderosa de todos los perros: ¡734 kg de fuerza! Pero tranquilo, son muy dulces con su familia. En comparación, el ser humano solo muerde con unos 70 kg.</div>
-        </div>
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="datos-curiosos-grid" style="margin-top:50px;">
-      <div class="dato-curioso color-coral aparicion">
-        <span class="dato-icono">😴</span>
-        <h4>Gatos dormilones</h4>
-        <p>Los gatos duermen entre 12 y 16 horas al día. ¡Más de la mitad de su vida la pasan durmiendo! Pero se despiertan al instante si escuchan un sonido interesante.</p>
-      </div>
-      <div class="dato-curioso color-cielo aparicion">
-        <span class="dato-icono">🐕</span>
-        <h4>Razas de perros</h4>
-        <p>Existen más de 340 razas de perros. Desde el diminuto Chihuahua de 15 cm hasta el Gran Danés que puede medir 1 metro de alto. ¡Todos descienden del lobo!</p>
-      </div>
-      <div class="dato-curioso color-lavanda aparicion">
-        <span class="dato-icono">😺</span>
-        <h4>Ronroneo sanador</h4>
-        <p>El ronroneo del gato vibra entre 25 y 150 Hz. ¡Esa frecuencia puede ayudar a sanar huesos y reducir el estrés! Tu gato es como un doctor peludo.</p>
-      </div>
-      <div class="dato-curioso color-hierba aparicion">
-        <span class="dato-icono">🦮</span>
-        <h4>Perros héroes</h4>
-        <p>Los perros pueden ser entrenados para detectar enfermedades, guiar ciegos, rescatar personas en avalanchas y hasta detectar terremotos antes de que ocurran.</p>
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/perrito.png" alt="Perrito"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐶 El mejor amigo</div>
+            <h3 class="tarjeta-titulo">Perrito</h3>
+            <p class="tarjeta-texto">¡El mejor amigo del hombre! Los perritos son juguetones, leales, les encanta correr tras la pelota y dar muchos besitos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Perrito. ¡El mejor amigo del hombre! Los perritos son juguetones, leales, les encanta correr tras la pelota y dar muchos besitos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/gatito.png" alt="Gatito"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐱 Ronroneo feliz</div>
+            <h3 class="tarjeta-titulo">Gatito</h3>
+            <p class="tarjeta-texto">Suaves y cariñosos. A los gatitos les gusta dormir mucho, ronronear cuando están felices y jugar con lanas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Gatito. Suaves y cariñosos. A los gatitos les gusta dormir mucho, ronronear cuando están felices y jugar con lanas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/conejo.png" alt="Conejito"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐰 Orejas largas</div>
+            <h3 class="tarjeta-titulo">Conejito</h3>
+            <p class="tarjeta-texto">Saltan por toda la casa. Les encanta comer zanahorias y verduras frescas. ¡Tienen unas orejas muy grandes y suaves!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Conejito. Saltan por toda la casa. Les encanta comer zanahorias y verduras frescas. ¡Tienen unas orejas muy grandes y suaves!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/hamster.png" alt="Hámster"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐹 Bolita corredora</div>
+            <h3 class="tarjeta-titulo">Hámster</h3>
+            <p class="tarjeta-texto">Un roedor muy chiquitito que guarda comida en sus mejillas. En la noche le encanta correr rápido en su rueda de juguete.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Hámster. Un roedor muy chiquitito que guarda comida en sus mejillas. En la noche le encanta correr rápido en su rueda de juguete.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/cobaya.png" alt="Cobaya (Cuy)"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐹 Silbido alegre</div>
+            <h3 class="tarjeta-titulo">Cobaya (Cuy)</h3>
+            <p class="tarjeta-texto">Parecen hámsteres gigantes pero no tienen cola. Cuando tienen hambre, hacen ruidos agudos como silbidos para llamarte.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cobaya o Cuy. Parecen hámsteres gigantes pero no tienen cola. Cuando tienen hambre, hacen ruidos agudos como silbidos para llamarte.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/loro.png" alt="Loro"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦜 Ave habladora</div>
+            <h3 class="tarjeta-titulo">Loro</h3>
+            <p class="tarjeta-texto">Aves súper coloridas e inteligentes. ¡Muchos loros pueden aprender a imitar las palabras que decimos nosotros!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Loro. Aves súper coloridas e inteligentes. ¡Muchos loros pueden aprender a imitar las palabras que decimos nosotros!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/canario.png" alt="Canario"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐦 Cantante amarillo</div>
+            <h3 class="tarjeta-titulo">Canario</h3>
+            <p class="tarjeta-texto">Un pajarito amarillo muy famoso. Los machos cantan hermosas melodías y alegran toda la casa con su música.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Canario. Un pajarito amarillo muy famoso. Los machos cantan hermosas melodías y alegran toda la casa con su música.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/tortuga-tierra.png" alt="Tortuga de Tierra"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐢 Paso lento</div>
+            <h3 class="tarjeta-titulo">Tortuga de Tierra</h3>
+            <p class="tarjeta-texto">Lleva su casita en la espalda. Camina muy muy lento y le encanta comer lechuga fresca y tomar baños de sol.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Tortuga de Tierra. Lleva su casita en la espalda. Camina muy muy lento y le encanta comer lechuga fresca y tomar baños de sol.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/pez-dorado.png" alt="Pez Dorado"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐟 Nada tranquilo</div>
+            <h3 class="tarjeta-titulo">Pez Dorado</h3>
+            <p class="tarjeta-texto">Vive feliz en su acuario de agua limpia. Es de color naranja brillante y le da paz a cualquier habitación.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pez Dorado. Vive feliz en su acuario de agua limpia. Es de color naranja brillante y le da paz a cualquier habitación.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/erizo.png" alt="Erizo de Tierra"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦔 Bolita de púas</div>
+            <h3 class="tarjeta-titulo">Erizo de Tierra</h3>
+            <p class="tarjeta-texto">Tiene la espalda llena de púas, pero si confía en ti bajará sus púas para que lo puedas acariciar. Son muy tiernos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Erizo de Tierra. Tiene la espalda llena de púas, pero si confía en ti bajará sus púas para que lo puedas acariciar. Son muy tiernos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/chinchilla.png" alt="Chinchilla"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐭 El pelo más suave</div>
+            <h3 class="tarjeta-titulo">Chinchilla</h3>
+            <p class="tarjeta-texto">Un animalito que da grandes saltos. ¡Su pelaje gris es el más suavecito del mundo! Se bañan con polvo o arena, nunca con agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Chinchilla. Un animalito que da grandes saltos. ¡Su pelaje gris es el más suavecito del mundo! Se bañan con arena, nunca con agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/huron.png" alt="Hurón"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦦 Fideo saltarín</div>
+            <h3 class="tarjeta-titulo">Hurón</h3>
+            <p class="tarjeta-texto">Es muy alargado y flexible. Son mascotas muy juguetonas que saltan de lado a lado cuando están felices y duermen muchas horas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Hurón. Es muy alargado y flexible. Son mascotas muy juguetonas que saltan de lado a lado cuando están felices y duermen muchas horas.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/iguana.png" alt="Iguana"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦎 Mini dinosaurio</div>
+            <h3 class="tarjeta-titulo">Iguana</h3>
+            <p class="tarjeta-texto">¡Un pequeño dragón para tener en casa! Necesita lámparas de calor especiales y come muchas verduras de hojas verdes.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Iguana. ¡Un pequeño dragón para tener en casa! Necesita lámparas de calor especiales y come muchas verduras de hojas verdes.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/gallina.png" alt="Gallina"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐔 Da huevitos</div>
+            <h3 class="tarjeta-titulo">Gallina</h3>
+            <p class="tarjeta-texto">Si tienes patio, puedes tener gallinas. Pican el suelo buscando semillas y gusanitos, y te regalan huevos frescos cada día.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Gallina. Si tienes patio, puedes tener gallinas. Pican el suelo buscando semillas y gusanitos, y te regalan huevos frescos cada día.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/caballo.png" alt="Caballo"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐴 Amigo gigante</div>
+            <h3 class="tarjeta-titulo">Caballo</h3>
+            <p class="tarjeta-texto">Para los que viven en el campo, el caballo es una mascota increíble. Es fuerte, inteligente y te permite montar sobre su lomo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Caballo. Para los que viven en el campo, el caballo es una mascota increíble. Es fuerte, inteligente y te permite montar sobre su lomo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/cerdito.png" alt="Cerdito Miniatura"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐷 Nariz rosada</div>
+            <h3 class="tarjeta-titulo">Cerdito Miniatura</h3>
+            <p class="tarjeta-texto">Los cerditos "mini pig" son mascotas muy limpias e inteligentes, igual que un perrito. Les encanta que les rasquen la pancita.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cerdito Miniatura. Los cerditos son mascotas muy limpias e inteligentes, igual que un perrito. Les encanta que les rasquen la pancita.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/gecko.png" alt="Gecko"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦎 Ojos grandes</div>
+            <h3 class="tarjeta-titulo">Gecko</h3>
+            <p class="tarjeta-texto">Un lagartito nocturno con ojos enormes que siempre parece estar sonriendo. Sus patitas tienen pegamento especial para trepar paredes.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Gecko. Un lagartito nocturno con ojos enormes que siempre parece estar sonriendo. Sus patitas tienen pegamento especial para trepar paredes.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/ninfa.png" alt="Cacatúa Ninfa"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🐦 Cresta amarilla</div>
+            <h3 class="tarjeta-titulo">Cacatúa Ninfa</h3>
+            <p class="tarjeta-texto">Un ave gris con cabeza amarilla, una elegante cresta y "chapitas" rojas en sus mejillas. Son muy dóciles y silban canciones.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Cacatúa Ninfa. Un ave gris con cabeza amarilla, una elegante cresta y chapitas rojas en sus mejillas. Son muy dóciles y silban canciones.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/alpaca.png" alt="Alpaca"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦙 Peluche andante</div>
+            <h3 class="tarjeta-titulo">Alpaca</h3>
+            <p class="tarjeta-texto">Otra mascota de campo. Son tímidas, tiernas y tienen muchísima lana que las hace parecer nubes con patas y cuello largo.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Alpaca. Otra mascota de campo. Son tímidas, tiernas y tienen muchísima lana que las hace parecer nubes con patas y cuello largo.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/mascotas/pato.png" alt="Pato de Collar"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ff9800;color:#fff;">🦆 Cuac cuac</div>
+            <h3 class="tarjeta-titulo">Pato de Collar</h3>
+            <p class="tarjeta-texto">Mascotas divertidas a las que les encanta el agua. Te seguirán caminando por todo el patio moviendo la cola y diciendo ¡cuac cuac!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pato. Mascotas divertidas a las que les encanta el agua. Te seguirán caminando por todo el patio moviendo la cola y diciendo ¡cuac cuac!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
 </section>
-
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -97,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -108,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -122,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>

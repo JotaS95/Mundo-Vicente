@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🦕 Dinosaurios — El Mundo de Vicente</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Mundo de Vicente - Dinosaurios</title>
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -18,94 +18,301 @@
     <button class="nav-hamburguesa" id="btnHamburguesa" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
     <ul class="nav-menu" id="navMenu">
       <li><a href="../fauna/index.html"><span class="nav-emoji">🐧</span> Fauna</a></li>
+      <li><a href="../aves/index.html"><span class="nav-emoji">🦅</span> Aves</a></li>
       <li><a href="../flora/index.html"><span class="nav-emoji">🌿</span> Flora</a></li>
       <li><a href="../carnivoras/index.html"><span class="nav-emoji">🪴</span> Carnívoras</a></li>
-      <li><a href="../dinosaurios/index.html" class="nav-activo"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
+      <li><a href="../dinosaurios/index.html"><span class="nav-emoji">🦕</span> Dinosaurios</a></li>
       <li><a href="../insectos/index.html"><span class="nav-emoji">🦋</span> Insectos</a></li>
       <li><a href="../marinos/index.html"><span class="nav-emoji">🐋</span> Océano</a></li>
       <li><a href="../mascotas/index.html"><span class="nav-emoji">🐱</span> Mascotas</a></li>
       <li><a href="../arboles/index.html"><span class="nav-emoji">🌳</span> Árboles</a></li>
-      <li><a href="../octonautas/index.html"><span class="nav-emoji">🚢</span> Octonautas</a></li>
-      <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
+            <li><a href="../juegos/index.html"><span class="nav-emoji">🎮</span> Zona de Juegos</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ========== DINOSAURIOS ========== -->
-<section class="seccion seccion-dinosaurios" id="dinosaurios">
-  <div class="seccion-contenido">
-    <h2 class="seccion-titulo">
-      <span class="emoji-titulo">🦕</span> El Mundo de los Dinosaurios <span class="emoji-titulo">🦖</span>
-    </h2>
-    <p class="seccion-subtitulo">Hace millones de años, criaturas gigantes caminaban por la Patagonia</p>
+<section class="hero-seccion" style="background: linear-gradient(135deg, #ffb74d 0%, #f57c00 100%);">
+  <div class="hero-contenido">
+    <h1 class="hero-titulo">¡Mundo Jurásico!</h1>
+    <p class="hero-subtitulo">Conoce a los lagartos terribles del pasado</p>
+    <button class="btn-narrador" onclick="leerTexto('Bienvenido a la sección de Dinosaurios. ¡Viajaremos millones de años en el tiempo para conocer a los gigantes prehistóricos!', this)">
+      <span class="icono-voz">🔊</span> Escuchar
+    </button>
+  </div>
+  <svg class="hero-onda" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" d="M0,60 C320,120 420,0 740,60 C1060,120 1120,0 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
 
-    <div class="destacada-layout aparicion">
-      <div class="destacada-info">
-        <h3>🦖 ¡Dinosaurios en la Patagonia!</h3>
-        <p>¿Sabías que en la Patagonia se han encontrado algunos de los dinosaurios más grandes que existieron? ¡La tierra donde vive Vicente fue hogar de gigantes!</p>
-        <div class="tarjeta-dato">
-          <span class="dato-emoji">🏆</span>
-          <div class="dato-texto"><strong>Patagotitan:</strong> Encontrado en la Patagonia argentina, era tan largo como 3 autobuses y pesaba como 10 elefantes. ¡El animal más grande que caminó sobre la Tierra!</div>
-        </div>
-      </div>
-      <div class="destacada-imagen">
-        <img src="../img/dinosaurios/dinosaurio.png" alt="Dinosaurio T-Rex">
-      </div>
-    </div>
+<section class="contenido-principal">
+  <div class="contenedor">
+    <div style="margin-top:60px;">
+      <div class="tarjeta-grid">
 
-    <div class="acordeon" style="margin-top:50px;">
-      <div class="acordeon-item aparicion">
-        <button class="acordeon-header" onclick="toggleAcordeon(this)">
-          <span class="emoji-acordeon">🦖</span> Tyrannosaurus Rex — El Rey de los Dinosaurios
-          <span class="flecha">▼</span>
-        </button>
-        <div class="acordeon-body">
-          <div class="acordeon-contenido">
-            <p>El T-Rex medía <strong>12 metros de largo</strong> y tenía dientes del tamaño de plátanos. A pesar de sus bracitos cortos, era el depredador más temible de su época. Podía morder con una fuerza de <strong>6 toneladas</strong>, suficiente para aplastar un auto.</p>
-            <p>🦷 Tenía más de 50 dientes que se reemplazaban constantemente. ¡Si se le caía uno, le crecía otro!</p>
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/t-rex.png" alt="Tyrannosaurus Rex"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d32f2f;color:#fff;">🦖 Rey lagarto</div>
+            <h3 class="tarjeta-titulo">Tyrannosaurus Rex</h3>
+            <p class="tarjeta-texto">El rey de los dinosaurios. Tenía dientes del tamaño de plátanos y una mordida súper poderosa. Sus brazos eran muy cortitos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('El tiranosaurio Rex. El rey de los dinosaurios. Tenía dientes del tamaño de plátanos y una mordida súper poderosa. Sus brazos eran muy cortitos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
           </div>
         </div>
-      </div>
-      <div class="acordeon-item aparicion">
-        <button class="acordeon-header" onclick="toggleAcordeon(this)">
-          <span class="emoji-acordeon">🦕</span> Argentinosaurus — El Gigante Amable
-          <span class="flecha">▼</span>
-        </button>
-        <div class="acordeon-body">
-          <div class="acordeon-contenido">
-            <p>Este gigante herbívoro medía <strong>35 metros de largo</strong> y pesaba unas 70 toneladas. ¡Era tan alto como un edificio de 7 pisos! Comía plantas todo el día y vivía en manadas para protegerse.</p>
-            <p>🥬 Necesitaba comer más de 400 kilos de plantas cada día. ¡Imagina cuánta ensalada es eso!</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/triceratops.png" alt="Triceratops"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#388e3c;color:#fff;">🛡️ Tres cuernos</div>
+            <h3 class="tarjeta-titulo">Triceratops</h3>
+            <p class="tarjeta-texto">Parecía un rinoceronte gigante con tres grandes cuernos y un escudo en su cabeza para protegerse del T-Rex.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Triceratops. Parecía un rinoceronte gigante con tres grandes cuernos y un escudo en su cabeza para protegerse del Tiranosaurio Rex.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
           </div>
         </div>
-      </div>
-      <div class="acordeon-item aparicion">
-        <button class="acordeon-header" onclick="toggleAcordeon(this)">
-          <span class="emoji-acordeon">🪶</span> Velocirraptor — La pluma veloz
-          <span class="flecha">▼</span>
-        </button>
-        <div class="acordeon-body">
-          <div class="acordeon-contenido">
-            <p>¡Sorpresa! El Velocirraptor real era del tamaño de un pavo y ¡tenía plumas! Pero era muy inteligente y cazaba en grupo. Tenía una garra especial en cada pata que usaba como un cuchillo.</p>
-            <p>🧠 Era uno de los dinosaurios más inteligentes. Su cerebro era grande en comparación con su cuerpo.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/velociraptor.png" alt="Velociraptor"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#1976d2;color:#fff;">🦅 Ladrón veloz</div>
+            <h3 class="tarjeta-titulo">Velociraptor</h3>
+            <p class="tarjeta-texto">Aunque en las películas se ven grandes, eran del tamaño de un pavo. ¡Y tenían plumas como los pájaros!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Velociraptor. Aunque en las películas se ven grandes, eran del tamaño de un pavo. ¡Y tenían plumas como los pájaros!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
           </div>
         </div>
-      </div>
-      <div class="acordeon-item aparicion">
-        <button class="acordeon-header" onclick="toggleAcordeon(this)">
-          <span class="emoji-acordeon">🛡️</span> Triceratops — El de tres cuernos
-          <span class="flecha">▼</span>
-        </button>
-        <div class="acordeon-body">
-          <div class="acordeon-contenido">
-            <p>Tenía 3 cuernos en la cabeza y un escudo óseo enorme. Medía 9 metros y pesaba como 2 elefantes. Era herbívoro pero podía defenderse de un T-Rex con sus cuernos afilados.</p>
-            <p>🔨 Su pico era tan fuerte que podía cortar plantas duras como tijeras de jardín gigantes.</p>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/brachiosaurus.png" alt="Brachiosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#fbc02d;color:#fff;">🦕 Cuello de jirafa</div>
+            <h3 class="tarjeta-titulo">Brachiosaurus</h3>
+            <p class="tarjeta-texto">Uno de los dinosaurios más altos. Su cuello larguísimo le servía para comer las hojas de los árboles más altos, igual que las jirafas.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Braquiosaurio. Uno de los dinosaurios más altos. Su cuello larguísimo le servía para comer las hojas de los árboles más altos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
           </div>
         </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/stegosaurus.png" alt="Stegosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#8e24aa;color:#fff;">🪨 Lagarto con placas</div>
+            <h3 class="tarjeta-titulo">Stegosaurus</h3>
+            <p class="tarjeta-texto">Tenía enormes placas en su espalda para calentarse al sol y una cola con cuatro púas afiladas para defenderse.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Estegosaurio. Tenía enormes placas en su espalda para calentarse al sol y una cola con cuatro púas afiladas para defenderse.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/ankylosaurus.png" alt="Ankylosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#795548;color:#fff;">🐢 Tanque blindado</div>
+            <h3 class="tarjeta-titulo">Ankylosaurus</h3>
+            <p class="tarjeta-texto">Parecía un tanque de guerra prehistórico. Su espalda estaba cubierta de hueso y tenía un gran martillo en la cola.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Anquilosaurio. Parecía un tanque de guerra prehistórico. Su espalda estaba cubierta de hueso y tenía un gran martillo en la cola.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/pteranodon.png" alt="Pteranodon"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0288d1;color:#fff;">🦇 Reptil volador</div>
+            <h3 class="tarjeta-titulo">Pteranodon</h3>
+            <p class="tarjeta-texto">No era exactamente un dinosaurio, sino un reptil volador sin dientes. Tenía una gran cresta en su cabeza y volaba sobre el océano.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Pteranodon. No era exactamente un dinosaurio, sino un reptil volador sin dientes. Tenía una gran cresta en su cabeza y volaba sobre el océano.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/spinosaurus.png" alt="Spinosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#c2185b;color:#fff;">🐊 Lagarto espinoso</div>
+            <h3 class="tarjeta-titulo">Spinosaurus</h3>
+            <p class="tarjeta-texto">¡Más grande que el T-Rex! Tenía una enorme vela en su espalda y cabeza de cocodrilo para cazar peces gigantes en el agua.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Espinosaurio. ¡Más grande que el Tiranosaurio Rex! Tenía una enorme vela en su espalda y cabeza de cocodrilo para cazar peces gigantes en el agua.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/diplodocus.png" alt="Diplodocus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#558b2f;color:#fff;">🦕 Cola de látigo</div>
+            <h3 class="tarjeta-titulo">Diplodocus</h3>
+            <p class="tarjeta-texto">Un dinosaurio muy largo. Podía usar su cola gigantesca como un látigo para asustar a los depredadores con el ruido.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Diplodocus. Un dinosaurio muy largo. Podía usar su cola gigantesca como un látigo para asustar a los depredadores con el ruido.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/parasaurolophus.png" alt="Parasaurolophus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ef6c00;color:#fff;">🎺 Cabeza de tubo</div>
+            <h3 class="tarjeta-titulo">Parasaurolophus</h3>
+            <p class="tarjeta-texto">Tenía un largo tubo hueco en su cabeza. Usaba este tubo para hacer sonidos muy fuertes como una trompeta para comunicarse.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Parasaurolophus. Tenía un largo tubo hueco en su cabeza. Usaba este tubo para hacer sonidos muy fuertes como una trompeta para comunicarse.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/allosaurus.png" alt="Allosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#d84315;color:#fff;">🦖 Lagarto extraño</div>
+            <h3 class="tarjeta-titulo">Allosaurus</h3>
+            <p class="tarjeta-texto">Era el rey carnívoro mucho antes de que existiera el T-Rex. Tenía cuernos pequeñitos sobre sus ojos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Alosaurio. Era el rey carnívoro mucho antes de que existiera el Tiranosaurio Rex. Tenía cuernos pequeñitos sobre sus ojos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/iguanodon.png" alt="Iguanodon"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#2e7d32;color:#fff;">👍 Dedo pulgar</div>
+            <h3 class="tarjeta-titulo">Iguanodon</h3>
+            <p class="tarjeta-texto">Tenía un pulgar gigante en forma de púa. Fue uno de los primeros dinosaurios en ser descubiertos por los científicos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Iguanodón. Tenía un pulgar gigante en forma de púa. Fue uno de los primeros dinosaurios en ser descubiertos por los científicos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/carnotaurus.png" alt="Carnotaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#c62828;color:#fff;">😈 Toro carnívoro</div>
+            <h3 class="tarjeta-titulo">Carnotaurus</h3>
+            <p class="tarjeta-texto">Un cazador muy rápido que tenía dos cuernos en la cabeza como un toro. ¡Sus bracitos eran todavía más pequeños que los del T-Rex!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Carnotauro. Un cazador muy rápido que tenía dos cuernos en la cabeza como un toro. ¡Sus bracitos eran todavía más pequeños que los del T-Rex!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/pachycephalosaurus.png" alt="Pachycephalosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#6a1b9a;color:#fff;">🔨 Cabeza dura</div>
+            <h3 class="tarjeta-titulo">Pachycephalosaurus</h3>
+            <p class="tarjeta-texto">Tenía un cráneo con forma de cúpula súper grueso (como un casco de 25 cm). Se cree que chocaban las cabezas para jugar.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Paquicefalosaurio. Tenía un cráneo con forma de cúpula súper grueso. Se cree que chocaban las cabezas para jugar.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/argentinosaurus.png" alt="Argentinosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#4e342e;color:#fff;">🏔️ Gigante sudamericano</div>
+            <h3 class="tarjeta-titulo">Argentinosaurus</h3>
+            <p class="tarjeta-texto">¡El animal terrestre más grande de todos los tiempos! Medía casi 40 metros de largo. ¡Pesaba lo mismo que 10 elefantes juntos!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Argentinosaurio. ¡El animal terrestre más grande de todos los tiempos! Medía casi 40 metros de largo y pesaba lo mismo que 10 elefantes juntos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/mosasaurus.png" alt="Mosasaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#0277bd;color:#fff;">🦈 Monstruo marino</div>
+            <h3 class="tarjeta-titulo">Mosasaurus</h3>
+            <p class="tarjeta-texto">Un reptil marino gigante y muy feroz. ¡Comía peces, tortugas y casi cualquier cosa que nadara en el océano prehistórico!</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Mosasaurio. Un reptil marino gigante y muy feroz. ¡Comía peces, tortugas y casi cualquier cosa que nadara en el océano prehistórico!', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/gallimimus.png" alt="Gallimimus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#f9a825;color:#fff;">🐔 Imitador de gallina</div>
+            <h3 class="tarjeta-titulo">Gallimimus</h3>
+            <p class="tarjeta-texto">Parecía un avestruz gigante sin plumas. No tenía dientes y corría rapidísimo en manadas para escapar del peligro.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Gallimimus. Parecía un avestruz gigante sin plumas. No tenía dientes y corría rapidísimo en manadas para escapar del peligro.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/plesiosaurus.png" alt="Plesiosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#00838f;color:#fff;">🌊 Cuello de serpiente</div>
+            <h3 class="tarjeta-titulo">Plesiosaurus</h3>
+            <p class="tarjeta-texto">Un reptil nadador con cuatro aletas como tortuga y un cuello larguísimo. Se cree que el monstruo del Lago Ness es uno de ellos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Plesiosaurio. Un reptil nadador con cuatro aletas como tortuga y un cuello larguísimo. Se cree que el monstruo del Lago Ness es uno de ellos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/compsognathus.png" alt="Compsognathus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#558b2f;color:#fff;">🦎 Dino mini</div>
+            <h3 class="tarjeta-titulo">Compsognathus</h3>
+            <p class="tarjeta-texto">¡Era un dinosaurio cazador pequeñísimo! Del tamaño de una gallina. Era muy rápido para atrapar lagartijas e insectos.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Compsognathus. ¡Era un dinosaurio cazador pequeñísimo! Del tamaño de una gallina. Era muy rápido para atrapar lagartijas e insectos.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
+        <div class="tarjeta aparicion">
+          <div class="tarjeta-imagen"><img src="../assets/imagenes/dinosaurios/therizinosaurus.png" alt="Therizinosaurus"></div>
+          <div class="tarjeta-cuerpo">
+            <div class="tarjeta-etiqueta" style="background:#ad1457;color:#fff;">✂️ Manos de tijera</div>
+            <h3 class="tarjeta-titulo">Therizinosaurus</h3>
+            <p class="tarjeta-texto">Tenía unas garras gigantescas, largas como una espada (1 metro). A pesar de dar miedo, las usaba para bajar hojas de los árboles.</p>
+            <button class="btn-narrador-footer" style="margin-top:12px;font-size:0.82rem;"
+              onclick="leerTexto('Therizinosaurus. Tenía unas garras gigantescas, largas como una espada de un metro. A pesar de dar miedo, las usaba para bajar hojas de los árboles.', this)">
+              <span class="icono-voz">🔊</span> Escuchar
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
 </section>
-
 
 <footer class="footer">
   <svg class="footer-onda" viewBox="0 0 1440 60" preserveAspectRatio="none">
@@ -113,8 +320,7 @@
   </svg>
   <div class="footer-contenido">
     <button class="btn-narrador-footer" 
-      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)"
-      title="Escuchar mensaje">
+      onclick="leerTexto('Hecho con mucho amor de papá para Vicente. Sigue explorando, aprendiendo y descubriendo el mundo. Pepe y tú son el mejor equipo de exploradores hijo. Te amo mucho chancho.', this)" title="Escuchar mensaje">
       <span class="icono-voz">🔊</span> Escuchar Mensaje
     </button>
     <h3>🌟 Hecho con mucho amor de papá para Vicente 🌟</h3>
@@ -124,13 +330,11 @@
   </div>
 </footer>
 
-
 <div class="pepe-guia" id="pepeGuia">
   <div class="pepe-tooltip" id="pepeTooltip">¡Haz clic en las secciones para aprender cosas nuevas! 🌟</div>
   <img src="../img/general/png-pepe.png" alt="Pepe guía">
 </div>
 
-<!-- ========== CONTROLES FLOTANTES ========== -->
 <div class="control-narrador" id="controlNarrador">
   <button id="btnPausarNarrador" onclick="togglePausarNarrador()" title="Pausar/Continuar lectura">⏸️</button>
   <button id="btnDetenerNarrador" onclick="detenerNarrador()" title="Detener la lectura">⏹️</button>
@@ -138,16 +342,13 @@
 
 <button class="btn-subir" id="btnSubir" onclick="subirArriba()" title="Volver al inicio">⬆️</button>
 
-<!-- ========== LIGHTBOX MODAL ========== -->
+<script src="../script.js"></script>
+
 <div class="lightbox-modal" id="lightboxModal" onclick="cerrarLightbox()">
-  <span class="lightbox-cerrar" title="Cerrar">&times;</span>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="Imagen ampliada">
+  <span class="lightbox-cerrar">&times;</span>
+  <img class="lightbox-contenido" id="lightboxImg">
   <div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<script src="../script.js"></script>
-</body>
-</html>
 
 </body>
 </html>
