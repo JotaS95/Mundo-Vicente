@@ -751,10 +751,10 @@ function iniciarLetras() {
 // ==========================================
 function iniciarLaberinto() {
   juegoCanvas.innerHTML = `
-    <h2 style="font-family: var(--font-titulo); font-size: 2.5rem; color: #00BCD4; margin-bottom: 10px;">🧀 El Laberinto</h2>
-    <p style="font-size: 1.2rem; color: #555; margin-bottom: 20px; text-align: center;">Usa los botones para guiar al ratoncito hasta el queso.</p>
-    <div id="gridLaberinto" style="display: grid; grid-template-columns: repeat(5, 60px); grid-template-rows: repeat(5, 60px); gap: 2px; background: #ccc; border: 4px solid #00BCD4; border-radius: 10px; padding: 2px; margin-bottom: 20px;"></div>
-    <div style="display: grid; grid-template-columns: 60px 60px 60px; grid-template-rows: 60px 60px; gap: 10px; align-items: center; justify-items: center;">
+    <h2 style="font-family: var(--font-titulo); font-size: clamp(1.65rem, 5vw, 2.5rem); color: #00BCD4; margin-bottom: 10px; text-align: center;">🧀 El Laberinto</h2>
+    <p style="font-size: 1.05rem; color: #555; margin-bottom: 18px; text-align: center;">Usa los botones para guiar al ratoncito hasta el queso.</p>
+    <div id="gridLaberinto" style="display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(5, 1fr); width: min(100%, 300px); aspect-ratio: 1; box-sizing: border-box; gap: 2px; background: #ccc; border: 4px solid #00BCD4; border-radius: 10px; padding: 2px; margin: 0 auto 20px;"></div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(52px, 60px)); grid-template-rows: repeat(2, minmax(52px, 60px)); gap: 10px; align-items: center; justify-items: center; justify-content: center;">
       <div style="grid-column: 2; grid-row: 1;"><button onclick="moverLaberinto(0, -1)" style="font-size:2rem; width:100%; height:100%; border-radius:10px; background:#2196F3; color:white; border:none; cursor:pointer;">⬆️</button></div>
       <div style="grid-column: 1; grid-row: 2;"><button onclick="moverLaberinto(-1, 0)" style="font-size:2rem; width:100%; height:100%; border-radius:10px; background:#2196F3; color:white; border:none; cursor:pointer;">⬅️</button></div>
       <div style="grid-column: 2; grid-row: 2;"><button onclick="moverLaberinto(0, 1)" style="font-size:2rem; width:100%; height:100%; border-radius:10px; background:#2196F3; color:white; border:none; cursor:pointer;">⬇️</button></div>
@@ -799,7 +799,7 @@ function iniciarLaberinto() {
     for(let y=0; y<5; y++) {
       for(let x=0; x<5; x++) {
         const celda = document.createElement('div');
-        celda.style.cssText = `width:60px; height:60px; display:flex; align-items:center; justify-content:center; font-size:2rem;`;
+        celda.style.cssText = `width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-size:clamp(1.35rem, 6vw, 2rem);`;
         if(mapaActual[y][x] === 1) {
           celda.style.background = '#795548'; celda.style.borderRadius = '5px';
         } else { celda.style.background = '#FFF8E1'; }
